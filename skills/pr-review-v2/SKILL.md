@@ -42,6 +42,8 @@ Treat meaningful comprehension cost as a finding even when no current defect is 
 
 ### Decision perspective
 
+Apply [simplify-design](../simplify-design/SKILL.md) to form an independent baseline from the original request and the base revision. Compare the proposed design against it.
+
 Infer decisions from the code, PR context, and local patterns. Separate observed facts, inferred intent, and unknown constraints. Evaluate whether each material choice fits established requirements and constraints and whether its benefits justify its costs. Explore meaningfully better alternatives without treating their advantages alone as proof that the current implementation needs correction. Worthwhile alternatives may be discussed even when the current implementation is acceptable.
 
 ## Findings
