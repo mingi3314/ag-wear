@@ -5,10 +5,8 @@ description: Find the simplest complete way to change behavior when proposing a 
 
 # Simplify Design
 
-Separate the intended outcome from the proposed means. When a condition drives complexity, check its basis in the request, prior agreements, and actual constraints. Treat unsupported inferences as assumptions. If revising a requirement could materially simplify the design while preserving the goal, identify the trade-off.
+Start from the closest behavior that works. When extending an action to a new case, first try changing only when or where it is available. Choosing an action and overriding how it works are separate capabilities. Follow existing inputs through to completion. Recompute derived values with the existing rules, even if that changes the result in your example.
 
-What would you change given the confirmed requirements and the code before this change? Trace the closest existing behavior and identify what prevents it from meeting the goal. Check whether reusing that path or relaxing a constraint is sufficient and safe.
+What required case would still fail? Before changing who decides a value, relaxing a check, or adding state, trace that need to the request, an agreement, or an actual constraint. An example you invented cannot establish a requirement. Check the scope of relevant sources.
 
-Justify new concepts by the concrete requirement or guarantee the simpler approach cannot satisfy. Compare alternatives against the same callers, data, and operating conditions. Preserve necessary safeguards and verification even when they cost more code.
-
-When a design creates a problem, consider removing the decision that caused it before adding another workaround. Ground any proposed simplification in what can go away, how the remaining design still works, and which trade-offs matter.
+Compare alternatives under the same conditions. If adjusting a requirement would simplify the design, explain what it would save and what would change. Preserve necessary guarantees and verification. When a design creates a problem, consider removing the decision that caused it before adding a workaround.

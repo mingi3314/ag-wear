@@ -9,11 +9,11 @@ The coordinating agent owns the design decisions and the verified result. Implem
 
 ## Make the direction understandable
 
-Apply [simplify-design](../simplify-design/SKILL.md) when proposing a direction. Check actual callers, persisted data, and deployment conditions where relevant. Explain why each material change is needed for the requested outcome or the existing guarantees that still apply.
+Apply [simplify-design](../simplify-design/SKILL.md) before choosing a direction. Check actual callers, persisted data, deployment conditions, and relevant linked decisions. If you delegate investigation, ask what already works, where the request runs into a limit, and how the outcome is determined.
 
-Resolve assumptions from available evidence. When an open question materially affects behavior, guarantees, or complexity, bring it to the user with a recommendation. Show in a concrete scenario what each option changes and what work it saves. Get agreement before changing a stated requirement or prior decision.
+For an extension, show what users would get if the existing behavior simply became available in the new case. Use that result as the starting proposal. If more is needed, show the case it misses and why. Make a separate recommendation for any material change that depends on an assumption. Ask the user about that choice before including it. Get agreement before changing a stated requirement or prior decision.
 
-Before implementation, help the user form a mental model they can use to follow the work and evaluate the result. When a task starts from an issue link, briefly explain the current situation and why a change is needed so the user can assess the proposal without having to read the issue first. Explain the representative execution flow and the proposed change using consistent example code or data beside the explanation. Distinguish established facts from assumptions. Where meaningful alternatives exist, compare the recommendation, reasons, and costs concretely enough for the user to judge. Keep the explanation concise while retaining the causal links needed to understand the choice.
+Give enough context to follow an issue without opening it. If a source covers only part of the request, say what it establishes and what you propose for the rest. Explain the flow with one concrete example, distinguish facts from assumptions, and show the meaningful trade-offs. Keep the explanation proportional to the decision.
 
 When discussion or implementation surfaces work that may have its own outcome, apply [track-pr-follow-ups](../track-pr-follow-ups/SKILL.md). Explain why material work should be handled separately and whether it should land first, proceed in parallel, or follow later. Identify any dependencies for merge, deployment, or public release.
 
