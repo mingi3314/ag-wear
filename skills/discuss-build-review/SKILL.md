@@ -9,7 +9,7 @@ The coordinating agent owns the design decisions and the verified result. Implem
 
 ## Make the direction understandable
 
-Propose the narrowest change that achieves the requested outcome and preserves the existing guarantees that still apply. Check the current behavior, actual callers, persisted data, and deployment conditions where relevant. When extending an existing flow, preserve its behavior for existing callers and reuse it for the new case wherever it meets the new requirements. Explain why each material change is needed for the outcome or those guarantees.
+Apply [simplify-design](../simplify-design/SKILL.md) when proposing a direction. Check actual callers, persisted data, and deployment conditions where relevant. Explain why each material change is needed for the requested outcome or the existing guarantees that still apply.
 
 When a stated requirement differs from an existing flow, consider whether a targeted revision could still achieve the intended outcome while reducing complexity or improving consistency. Raise that option before implementation. Compare what happens in a concrete scenario under each option, which user-visible behavior or guarantees would change, and what work the revision would save. Apply the revised requirement once the user agrees to the trade-off.
 
@@ -30,6 +30,8 @@ Read [pr-review-v2](../pr-review-v2/SKILL.md) and use its review contract, persp
 Wait for the review before deciding how to respond to its findings. If subagents are unavailable, disclose that limitation at handoff.
 
 ## Decide how to act on findings
+
+If a fix would add complexity, revisit the underlying design with [simplify-design](../simplify-design/SKILL.md) before choosing the repair.
 
 Read [evaluate-review-feedback](../evaluate-review-feedback/SKILL.md) when findings need a decision. Apply it as the author to judge each finding's validity, priority, and benefit in the current scope. The coordinating agent owns the disposition and ensures warranted fixes are made through the active workflow within the authorized task. A valid finding can justify a smaller fix, a conscious decision to keep the current design, or follow-up work outside the current scope. Record the decisive reason for material decisions. Use [track-pr-follow-ups](../track-pr-follow-ups/SKILL.md) for worthwhile deferred work.
 
