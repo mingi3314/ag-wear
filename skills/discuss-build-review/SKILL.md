@@ -11,7 +11,7 @@ The coordinating agent owns the design decisions and the verified result. Implem
 
 Apply [simplify-design](../simplify-design/SKILL.md) when proposing a direction. Check actual callers, persisted data, and deployment conditions where relevant. Explain why each material change is needed for the requested outcome or the existing guarantees that still apply.
 
-When a stated requirement differs from an existing flow, consider whether a targeted revision could still achieve the intended outcome while reducing complexity or improving consistency. Raise that option before implementation. Compare what happens in a concrete scenario under each option, which user-visible behavior or guarantees would change, and what work the revision would save. Apply the revised requirement once the user agrees to the trade-off.
+Resolve assumptions from available evidence. When an open question materially affects behavior, guarantees, or complexity, bring it to the user with a recommendation. Show in a concrete scenario what each option changes and what work it saves. Get agreement before changing a stated requirement or prior decision.
 
 Before implementation, help the user form a mental model they can use to follow the work and evaluate the result. When a task starts from an issue link, briefly explain the current situation and why a change is needed so the user can assess the proposal without having to read the issue first. Explain the representative execution flow and the proposed change using consistent example code or data beside the explanation. Distinguish established facts from assumptions. Where meaningful alternatives exist, compare the recommendation, reasons, and costs concretely enough for the user to judge. Keep the explanation concise while retaining the causal links needed to understand the choice.
 
@@ -31,7 +31,7 @@ Wait for the review before deciding how to respond to its findings. If subagents
 
 ## Decide how to act on findings
 
-If a fix would add complexity, revisit the underlying design with [simplify-design](../simplify-design/SKILL.md) before choosing the repair.
+If a fix would add complexity, revisit the underlying design with [simplify-design](../simplify-design/SKILL.md) before choosing the repair. Return to the direction discussion if a proposed simplification requires changing the agreement.
 
 Read [evaluate-review-feedback](../evaluate-review-feedback/SKILL.md) when findings need a decision. Apply it as the author to judge each finding's validity, priority, and benefit in the current scope. The coordinating agent owns the disposition and ensures warranted fixes are made through the active workflow within the authorized task. A valid finding can justify a smaller fix, a conscious decision to keep the current design, or follow-up work outside the current scope. Record the decisive reason for material decisions. Use [track-pr-follow-ups](../track-pr-follow-ups/SKILL.md) for worthwhile deferred work.
 
