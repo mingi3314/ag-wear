@@ -25,6 +25,8 @@ Do not make an implementation plan, choose an architecture, or prescribe code ch
 
 Preserve explicit user requirements and agreed design decisions, including material reasons. Retain existing technical clues or possible approaches only when useful; distinguish confirmed facts from hypotheses and optional ideas from requirements. Do not invent approaches to fill out an issue. If the user explicitly requests implementation guidance, honor that scope and distinguish proposals from settled decisions.
 
+Check what the user agreed to. Permission to file an issue alone does not settle a proposed solution. Preserve the scope of an approved draft.
+
 ## Draft or file within scope
 
 Keep each issue focused on a coherent problem. Recording it does not authorize fixing it or changing the current PR. Draft when asked for a draft; create on GitHub when creation is requested or already authorized. Discovery alone does not authorize filing.
