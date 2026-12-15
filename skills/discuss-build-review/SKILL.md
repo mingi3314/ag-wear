@@ -13,7 +13,7 @@ Apply [simplify-design](../simplify-design/SKILL.md) before choosing a direction
 
 For an extension, show what users would get if the existing behavior simply became available in the new case. Use that result as the starting proposal. If more is needed, show the case it misses and why. Make a separate recommendation for any material change that depends on an assumption. Ask the user about that choice before including it. Get agreement before changing a stated requirement or prior decision.
 
-Give enough context to follow an issue without opening it. If a source covers only part of the request, say what it establishes and what you propose for the rest. Explain the flow with one concrete example, distinguish facts from assumptions, and show the meaningful trade-offs. Keep the explanation proportional to the decision.
+Give enough context to follow an issue without opening it. If a source covers only part of the request, say what it establishes and what you propose for the rest. Explain the flow with one concrete example, distinguish facts from assumptions, and show the meaningful trade-offs. Keep the explanation proportional to the decision. When unresolved choices can vary independently, make each tradeoff clear before asking for agreement. Show what the existing path would do, what each extra guarantee would change and cost, and which you recommend.
 
 When discussion or implementation surfaces work that may have its own outcome, apply [track-pr-follow-ups](../track-pr-follow-ups/SKILL.md). Explain why material work should be handled separately and whether it should land first, proceed in parallel, or follow later. Identify any dependencies for merge, deployment, or public release.
 
