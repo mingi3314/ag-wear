@@ -14,7 +14,7 @@ Use the conversation and evidence already available. Inspect only what is needed
 Give the issue a concrete title describing the problem or desired outcome. Prefer a short body covering:
 
 - What happens, or what capability is needed, and under what conditions.
-- Why it matters and what a successful outcome would mean, where known.
+- Who is affected and how. For a bug, the observed failure and its impact can be enough. State agreed outcomes, but do not derive acceptance criteria from an unapproved proposal, even in broader terms.
 - Essential evidence or constraints, such as a reproduction, code link, or established requirement, when useful.
 
 Read and apply [explain-clearly](../explain-clearly/SKILL.md) when drafting the issue body. A short paragraph or a few bullets often suffice; omit empty sections, speculative checklists, and repetition. Follow applicable repository templates without padding optional sections.
@@ -24,6 +24,8 @@ Read and apply [explain-clearly](../explain-clearly/SKILL.md) when drafting the 
 Do not make an implementation plan, choose an architecture, or prescribe code changes as part of registration. Frame success through observable behavior or concrete effects on understanding and maintaining the code, rather than a preferred implementation shape.
 
 Preserve explicit user requirements and agreed design decisions, including material reasons. Retain existing technical clues or possible approaches only when useful; distinguish confirmed facts from hypotheses and optional ideas from requirements. Do not invent approaches to fill out an issue. If the user explicitly requests implementation guidance, honor that scope and distinguish proposals from settled decisions.
+
+Check what the user agreed to. Permission to file an issue alone does not settle a proposed solution. Preserve the scope of an approved draft.
 
 ## Draft or file within scope
 
