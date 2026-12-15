@@ -14,7 +14,7 @@ Use the conversation and evidence already available. Inspect only what is needed
 Give the issue a concrete title describing the problem or desired outcome. Prefer a short body covering:
 
 - What happens, or what capability is needed, and under what conditions.
-- Why it matters and what a successful outcome would mean, where known.
+- Who is affected and how. For a bug, the observed failure and its impact can be enough. State agreed outcomes, but do not derive acceptance criteria from an unapproved proposal, even in broader terms.
 - Essential evidence or constraints, such as a reproduction, code link, or established requirement, when useful.
 
 Read and apply [explain-clearly](../explain-clearly/SKILL.md) when drafting the issue body. A short paragraph or a few bullets often suffice; omit empty sections, speculative checklists, and repetition. Follow applicable repository templates without padding optional sections.
