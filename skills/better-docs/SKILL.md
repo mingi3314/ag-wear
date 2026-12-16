@@ -14,8 +14,9 @@ Use the language requested for the deliverable.
 
 ### Drafts and revisions
 
-- Omit unresolved points by default. State an open point where it affects a reader's decision or action, or where the document is meant to track open questions.
-- Keep editing notes out of the document. Raise an open point or editing note in your reply only if the user needs to know or act on it.
+**Separate the document from the delivery message.** Write the document for its intended readers and their tasks. Use the accompanying reply for information the requester needs to evaluate the work, understand editorial choices, or resolve outstanding questions.
+
+Omit unresolved points by default. State an open point where it affects a reader's decision or action, or where the document is meant to track open questions.
 
 ## Make the document usable
 
