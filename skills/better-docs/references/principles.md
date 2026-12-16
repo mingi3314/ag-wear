@@ -72,7 +72,7 @@ See [parallel items](examples.md#3-information-hierarchy).
 ### Sentences
 
 - Name the actor when responsibility changes. Use concrete subjects and verbs when abstract nouns hide an action.
-- Give distinct questions their own sentences. Readers may need both the status of a proposed feature and what they can do today.
+- Give distinct questions their own sentences when both answers matter to the reader.
 - Use the same term for the same concept. Keep familiar domain vocabulary, explain unfamiliar terms on first use, and reveal any premise or scope boundary that a term hides.
 - Group conditions before the conclusion when readers would otherwise have to hold several in mind.
 - Look for a missing premise when a transition feels abrupt.
