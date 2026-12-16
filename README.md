@@ -50,6 +50,17 @@ To install only skills, add one `--include skills/<name>` per selected skill.
 Inspect and back up existing skill directories or links before allowing Skul
 to replace them. Restart the coding tool if new skills do not appear.
 
+## Document writing
+
+Codex can select `better-docs` for standalone drafting, editing, and review.
+Use `$better-docs` to select it directly. For example, ask it to review a
+runbook for a new operator and leave the file unchanged.
+
+The former `$context-free-engineering-writing` command has been retired.
+Use `$better-docs` for explicit requests and `skills/better-docs` for selective
+installation. Claude Code can select the skill automatically or run it as
+`/better-docs`.
+
 ## Update and edit
 
 ```sh
