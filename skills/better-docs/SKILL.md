@@ -4,14 +4,20 @@ description: Draft, review, or revise standalone documents such as guides, runbo
 ---
 # Better Docs
 
-Start with the reader's task. Put the behavior, decision, or next action where the reader looks for it. Give readers the premises they need at the point of use, using the technical vocabulary they already know.
-
-Group items at the same level by the same criterion. Keep conditions and exceptions near the rule they qualify, and keep causes with their effects. Choose headings, prose, lists, or tables according to what readers need to find, follow, or compare. State the current procedure and retain history where readers need it to assess a decision.
-
-Check the source before changing meaning. Preserve actors, triggers, scope, exceptions, and certainty. Label a recommendation where it appears, especially if you move it into a required procedure. Keep current policy and proposals distinct. Use the conversation to recover relevant premises while keeping private discussion out of the deliverable.
+## Match the request
 
 - **Draft** from available decisions and evidence. Surface unresolved points where they affect the reader.
-- **Review** against a realistic reader task. Point to the passage, explain the likely consequence, and suggest a focused improvement. Leave the source unchanged unless the user asks for edits.
-- **Revise** within the requested scope. Test the result against a normal case and a relevant exception to see whether readers reach the same decision.
+- **Review** against a realistic reader task. Cite the passage, explain its likely consequence, and suggest a focused improvement. Leave the source unchanged unless the user asks for edits.
+- **Revise** within the requested scope. Compare the original and revised guidance in a normal case and a relevant exception.
 
-Read [Principles](references/principles.md) when audience depth, document scope, policy ownership, or several interacting review criteria need judgment. Read [Examples](references/examples.md) when a concrete rewrite would help with hierarchy, sentence flow, recommendation strength, or format.
+## Make the document usable
+
+- Put the behavior, decision, or next action where readers look for it. Give premises at the point of use and use terms the audience knows. Keep private discussion out of the deliverable.
+- Group peer items by the same criterion. Keep conditions with their rules and causes with their effects. Choose headings, prose, lists, or tables to help readers find, follow, or compare information.
+- Describe the current procedure. Keep decision history where it helps readers assess the choice.
+- Preserve actors, triggers, scope, exceptions, and certainty. Label recommendations where they appear, especially in procedures. Distinguish current policy from proposals.
+
+## Read when needed
+
+- [Principles](references/principles.md) covers audience depth, document scope, policy ownership, and review across several criteria.
+- [Examples](references/examples.md) shows concrete rewrites for hierarchy, flow, format, and recommendation strength.

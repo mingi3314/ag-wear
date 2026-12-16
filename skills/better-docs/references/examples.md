@@ -1,84 +1,350 @@
 # Revision Examples
 
-These examples generalize editing cases and use fictional policies and systems. Each comparison illustrates a decision in the [principles](principles.md).
+These examples use fictional policies and systems. The [principles](principles.md)
+explain when to apply each technique.
 
 ## 1. Audience and purpose
 
-A reader opening a guide wants to understand why totals doubled.
+A report joined one payment to two refunds and counted the payment twice.
+Business readers need the cause and maintainers also need the repair.
 
-- **Don’t** — “The report has the fan-out issue discussed earlier.”
-- **Do** — “Joining a payment to two refunds made the report count the payment twice.”
-- **Better** — Start with that explanation for everyone. In the repair section for maintainers, explain how to sum refunds per payment before joining. Readers can find the explanation at the depth they need.
+**Don’t**
+
+```markdown
+The report has the fan-out issue discussed earlier.
+```
+
+Readers need the earlier discussion to understand the error.
+
+**Do**
+
+```markdown
+The report matched one payment to two refunds and counted the payment
+twice. To prevent double counting, sum refunds by payment before joining
+them to the payment records.
+```
+
+The paragraph gives both the cause and the repair.
+
+**Better**
+
+```markdown
+### Why revenue doubled
+
+The report matched one payment to two refunds and counted the payment
+twice.
+
+### Repair the report
+
+Sum refunds by payment before joining them to the payment records.
+```
+
+The headings let readers go straight to the explanation or the repair.
 
 ## 2. Document scope
 
-A reconciliation guide describes local checks and production verification.
+A guide tells operators what to verify in each environment.
 
-- **Don’t** — “We decided against a separate staging environment. Use test data locally and in CI, then reconcile live results in production.”
-- **Do** — “Run regression checks with synthetic data locally and in CI. In production, compare the live totals with the ledger.”
-- **Better** — Use two peer bullets labeled **Local and CI** and **Production**. Each tells the operator what evidence to check in that environment.
+**Don’t**
 
-An incident rule belongs in the guide if removing it would change an action. “If the replica is unreachable, keep the reporting job paused. Redirecting the traffic to the primary would increase its load during the outage.” This gives operators the trigger, action, and reason.
+```markdown
+We decided against a separate staging environment. Verify calculation
+rules and check for regressions using synthetic data locally and in CI.
+In production, compare live totals with the ledger.
+```
+
+The discarded option delays the procedure.
+
+**Do**
+
+```markdown
+Verify calculation rules and check for regressions using synthetic data
+locally and in CI. In production, compare live totals with the ledger.
+```
+
+Both current checks remain.
+
+**Better**
+
+```markdown
+| Environment | What to verify |
+| --- | --- |
+| Local and CI | Use synthetic data to check rules and regressions. |
+| Production | Compare live totals with the ledger. |
+```
+
+The table is useful when operators look up the check by environment.
+
+### A constraint that still applies
+
+During an outage, the reporting job stays paused if the replica is
+unreachable. Redirecting traffic to the primary would increase its load.
+
+**Don’t**
+
+```markdown
+If the replica is unreachable during an outage, keep reporting paused.
+```
+
+The instruction leaves the fallback and its risk unstated.
+
+**Do**
+
+```markdown
+If the replica is unreachable during an outage, keep reporting paused.
+Redirecting reporting traffic to the primary would increase its load.
+Keep that traffic off the primary during the outage.
+```
+
+The trigger, restriction, and reason stay together.
 
 ## 3. Information hierarchy
 
-An inventory guide covers verification in development and production.
+Both environments use a fresh export. Development uses a fixture.
+Production checks row counts and flags missing items.
 
-- **Don’t** — Put “Check the inventory in each environment,” “Use a fixture in development,” and two production checks at the same depth.
-- **Do** — Move the shared goal above the list. Use **Development** and **Production** as peer items.
-- **Better** — Put the two production checks under **Production**. If both environments require a fresh export, state that precondition before the list.
+**Don’t**
+
+```markdown
+- Use a fresh export for every environment.
+- Use a fixture in development.
+- Check row counts in production.
+- Flag missing items in production.
+```
+
+The list mixes a shared prerequisite with environment-specific checks.
+
+**Do**
+
+```markdown
+Use a fresh export for every environment.
+
+- **Development** — Use a fixture.
+- **Production** — Check row counts and flag missing items.
+```
+
+The prerequisite sits above two peer items.
+
+**Better**
+
+```markdown
+Use a fresh export for every environment.
+
+- **Development** — Use a fixture.
+- **Production**
+  - Check row counts.
+  - Flag missing items.
+```
+
+Production readers can scan each check on its own.
 
 ## 4. Readability
 
-A long Korean heading can move its trigger and action into the body.
+### 짧은 제목
 
-- **Don’t** — “재고 갱신 중 입력 파일이 없다고 나올 때 담당자가 처리하는 방법”
-- **Do** — Use “재고 파일 누락” and open with “갱신 중 재고 파일이 없다는 오류가 나오면 최근 내보내기 작업을 확인하세요.”
-- **Better** — If the operator also needs to know why, connect the cause to the next action in the same paragraph. “내보내기가 끝나지 않았다면 완료 후 다시 갱신하세요. 먼저 갱신하면 일부 품목이 빠질 수 있습니다.”
+갱신 중 재고 파일이 없다는 오류가 나오면 최근 내보내기 작업을 확인한다.
 
-For separate reader questions, give each answer room. “바코드 도입은 검토 중이며 현재 접수에 필요하지 않습니다” is accurate. “바코드 도입은 검토 중입니다. 지금은 바코드 없이 접수할 수 있습니다” makes both the decision status and today's action independently findable.
+**Don’t**
+
+```markdown
+### 재고 갱신 중 입력 파일이 없다고 나올 때 처리하는 방법
+
+최근 내보내기 작업을 확인하세요.
+```
+
+제목에 조건이 길게 달려 있어 목차에서 훑어보기 어렵습니다.
+
+**Do**
+
+```markdown
+### 재고 파일 누락
+
+갱신 중 재고 파일이 없다는 오류가 나오면
+최근 내보내기 작업을 확인하세요.
+```
+
+제목은 찾을 말을 앞에 두고, 본문은 조건과 행동을 함께 알려 줍니다.
+
+### 다른 질문에는 다른 문장
+
+반납 담당자는 바코드 도입 여부와 지금 접수할 수 있는지를 확인한다.
+
+**Don’t**
+
+```markdown
+바코드 도입을 검토하고 있으나 현재 접수에 필요하지는 않습니다.
+```
+
+검토 상태와 지금 할 수 있는 일을 한 문장에서 찾아야 합니다.
+
+**Do**
+
+```markdown
+바코드 도입은 검토 중입니다.
+지금은 바코드 없이 접수할 수 있습니다.
+```
+
+한 문장은 검토 상태에, 다른 문장은 현재 접수 조건에 답합니다.
 
 ## 5. Format
 
-An operator checks a device before closing a desk. Use numbered steps when order determines the result. Use descriptive bullets when readers come back to check independent rules.
+창구를 닫기 전에 보관함을 잠근다. 잠금에 실패하면 당직자에게 연락하고
+창구에서 기다린다.
 
-**Don’t** — Compressed fragments hide the action and timing.
+**Don’t**
 
-> - 마감 전 잠금 완료
-> - 실패 시 당직 연락 및 대기
+```markdown
+- 마감 전 잠금 완료
+- 실패 시 당직 연락 및 대기
+```
 
-**Do** — Use complete statements.
+무엇을 잠그고 어디서 기다리는지 항목만 읽어서는 알기 어렵습니다.
 
-> - 창구를 닫기 전에 보관함을 잠급니다.
-> - 잠금에 실패하면 당직자에게 연락하고 창구에서 기다립니다.
+**Do**
 
-**Better** — Put each complete statement under its retrieval cue, keeping the exception with its action.
+```markdown
+- 창구를 닫기 전에 보관함을 잠급니다.
+- 잠금에 실패하면 당직자에게 연락하고 창구에서 기다립니다.
+```
 
-> - **정상 마감** — 창구를 닫기 전에 보관함을 잠급니다.
-> - **잠금 실패** — 당직자에게 연락하고 창구에서 기다립니다.
+조건과 행동을 한 항목에서 읽을 수 있습니다.
 
-A short value such as a deadline can still be a fragment under a specific label. Full sentences help when a bullet carries a condition and an action.
+**Better**
+
+```markdown
+- **정상 마감** — 창구를 닫기 전에 보관함을 잠급니다.
+- **잠금 실패** — 당직자에게 연락하고 창구에서 기다립니다.
+```
+
+상황을 나타내는 말만 강조하면 필요한 항목을 바로 찾을 수 있습니다.
 
 ## 6. Accuracy of meaning
 
-A waiting-list clerk needs to know who can reserve a newly available seat and for how long.
+### 예약 대상과 기한
 
-- **Don’t** — “자리가 나면 대기자에게 이메일을 보냅니다. 30분 안에 예약할 수 있습니다.”
-- **Do** — “자리가 나면 대기 순서에 따라 한 명에게 이메일을 보냅니다. 메일 발송 시각부터 30분 동안 그 사람만 해당 좌석을 예약할 수 있습니다.”
-- **Better** — Keep the notification sentence and give each common question its own label. **예약 대상** — 안내 메일을 받은 사람만 예약 가능. **예약 기한** — 메일 발송 시각부터 30분.
+자리가 나면 대기 순서에 따라 한 명에게 이메일을 보낸다.
+발송 시각부터 30분 동안 그 사람만 해당 좌석을 예약할 수 있다.
 
-A return guide recommends writing the date in pencil on the original envelope. A tag is allowed when the surface smudges.
+**Don’t**
 
-- **Don’t** — “2. 원래 봉투에 연필로 반납일을 적으세요.” The numbered imperative changes a recommendation into a required step.
-- **Do** — “원래 봉투에 연필로 반납일을 적는 것을 권장합니다. 글씨가 번지는 재질이면 꼬리표를 써도 됩니다.”
-- **Better** — Put those two sentences under **반납일 표시**, outside the required checklist. The exception stays with the recommendation.
+```markdown
+자리가 나면 대기자에게 이메일을 보냅니다.
+30분 안에 예약할 수 있습니다.
+```
 
-For attachment policy, a 35 MB limit and a recommendation to share a link above 20 MB answer different questions. Use **Maximum** and **Recommendation** labels and retain the recommendation's condition that the recipient already has access. If a proposed 40 MB pilot affects a future handoff, identify it as under review and give the current limit separately.
+누구에게 예약 권한이 있고 언제부터 30분을 세는지 불분명합니다.
+
+**Do**
+
+```markdown
+자리가 나면 대기 순서에 따라 한 명에게 이메일을 보냅니다.
+메일 발송 시각부터 30분 동안
+그 사람만 해당 좌석을 예약할 수 있습니다.
+```
+
+발송 순서와 예약 대상, 기한이 모두 드러납니다.
+
+**Better**
+
+```markdown
+자리가 나면 대기 순서에 따라 한 명에게 이메일을 보냅니다.
+
+- **예약 대상** — 메일을 받은 사람만 해당 좌석을 예약할 수 있습니다.
+- **예약 기한** — 메일 발송 시각부터 30분입니다.
+```
+
+문의 내용에 따라 대상과 기한을 따로 찾을 수 있습니다.
+
+### 반납일 표시 권고
+
+원래 봉투에 연필로 반납일을 적는 방법을 권장한다.
+글씨가 번지는 재질이면 꼬리표를 써도 된다.
+
+**Don’t**
+
+```markdown
+1. 원래 봉투에 연필로 반납일을 적으세요.
+   글씨가 번지는 재질이면 꼬리표를 써도 됩니다.
+```
+
+번호와 명령형 어미 때문에 권고가 필수 절차처럼 읽힙니다.
+
+**Do**
+
+```markdown
+### 반납일 표시
+
+원래 봉투에 연필로 반납일을 적는 것을 권장합니다.
+글씨가 번지는 재질이면 꼬리표를 써도 됩니다.
+```
+
+권고와 대안을 같은 절에 둡니다.
+
+### Attachment limit and link preference
+
+Attachments have a 35 MB limit. For attachments over 20 MB, recommend a link
+when the recipient already has access. A 40 MB pilot is under review and
+matters to readers planning a later handoff.
+
+**Don’t**
+
+```markdown
+### Attachments
+
+Use a link for anything over 20 MB. The attachment limit is moving to
+40 MB.
+```
+
+The rewrite makes the link mandatory, drops the access condition, and presents a proposal as policy.
+
+**Do**
+
+```markdown
+### Attachments
+
+- **Limit today** — Attachments up to 35 MB are accepted.
+- **Recommendation** — For files over 20 MB, prefer a link if the
+  recipient already has access.
+- **Pilot** — A 40 MB limit is under review.
+```
+
+Each line has its own scope and force.
 
 ## 7. Maintenance
 
-An add-on follows the shared refund policy and uses a calculation tool.
+An add-on follows the shared refund policy. For this example, unused passes
+qualify, and the refund equals the unused balance. A calculator accepts the
+unused balance and shows the refund amount.
 
-- **Don’t** — Copy the eligibility rules and the formula into both the refund policy and the add-on specification.
-- **Do** — Put eligibility and the formula in the policy. The add-on specification states that the policy applies and links to it. The tool guide explains the inputs and how to read the result.
-- **Better** — If desk staff rely on a short guide, include the eligibility conditions they need at the desk and link to the policy. When eligibility changes, check the guide alongside the governing text.
+**Don’t**
+
+```markdown
+### Shared refund policy
+
+Unused passes qualify. The refund equals the unused balance.
+
+### Add-on specification
+
+Unused passes qualify. The refund equals the unused balance.
+Enter the unused balance in the calculator to see the refund amount.
+```
+
+A policy change can leave the duplicated rule out of sync.
+
+**Do**
+
+```markdown
+### Shared refund policy
+
+Unused passes qualify. The refund equals the unused balance.
+
+### Add-on specification
+
+The [shared refund policy](#shared-refund-policy) applies.
+
+### Calculator guide
+
+Enter the unused balance. The calculator shows the refund amount.
+```
+
+The specification points to the rule and the guide describes the tool. A desk guide that needs an immediate eligibility decision can summarize the condition and link to the policy. Check that summary when eligibility changes.
