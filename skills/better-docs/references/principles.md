@@ -95,7 +95,7 @@ See [headings and sentence flow](examples.md#4-readability).
 - Use diagrams for relationships or branching paths. Make clear whether arrows represent sequence or dependency.
 - Omit an example or visual when the prose alone is equally easy to understand.
 
-See [Korean list phrasing](examples.md#5-format).
+See [list phrasing and scan cues](examples.md#5-format).
 
 ## 6. Accuracy of meaning
 

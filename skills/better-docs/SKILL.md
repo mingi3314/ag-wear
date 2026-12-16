@@ -6,6 +6,8 @@ description: Draft, review, or revise standalone documents such as guides, runbo
 
 ## Match the request
 
+Use the language requested for the deliverable.
+
 - **Draft** from available decisions and evidence. Surface unresolved points where they affect the reader.
 - **Review** against a realistic reader task. Cite the passage, explain its likely consequence, and suggest a focused improvement. Leave the source unchanged unless the user asks for edits.
 - **Revise** within the requested scope. Compare the original and revised guidance in a normal case and a relevant exception.

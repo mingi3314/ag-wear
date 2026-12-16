@@ -140,145 +140,149 @@ Production readers can scan each check on its own.
 
 ## 4. Readability
 
-### 짧은 제목
+### Short headings
 
-갱신 중 재고 파일이 없다는 오류가 나오면 최근 내보내기 작업을 확인한다.
-
-**Don’t**
-
-```markdown
-### 재고 갱신 중 입력 파일이 없다고 나올 때 처리하는 방법
-
-최근 내보내기 작업을 확인하세요.
-```
-
-제목에 조건이 길게 달려 있어 목차에서 훑어보기 어렵습니다.
-
-**Do**
-
-```markdown
-### 재고 파일 누락
-
-갱신 중 재고 파일이 없다는 오류가 나오면
-최근 내보내기 작업을 확인하세요.
-```
-
-제목은 찾을 말을 앞에 두고, 본문은 조건과 행동을 함께 알려 줍니다.
-
-### 다른 질문에는 다른 문장
-
-반납 담당자는 바코드 도입 여부와 지금 접수할 수 있는지를 확인한다.
+When an inventory refresh reports a missing input file, check the latest
+export job.
 
 **Don’t**
 
 ```markdown
-바코드 도입을 검토하고 있으나 현재 접수에 필요하지는 않습니다.
+### What to do when an input file is missing during an inventory refresh
+
+Check the latest export job.
 ```
 
-검토 상태와 지금 할 수 있는 일을 한 문장에서 찾아야 합니다.
+The condition makes the heading hard to scan in a contents list.
 
 **Do**
 
 ```markdown
-바코드 도입은 검토 중입니다.
-지금은 바코드 없이 접수할 수 있습니다.
+### Missing inventory file
+
+If the refresh reports a missing inventory file, check the latest export
+job.
 ```
 
-한 문장은 검토 상태에, 다른 문장은 현재 접수 조건에 답합니다.
+The heading names the problem. The body gives the trigger and action together.
+
+### Separate reader questions
+
+Returns staff need to know whether barcode scanning is planned and whether
+they can accept a return today.
+
+**Don’t**
+
+```markdown
+Although we are considering barcode scanning, you do not need a barcode
+to accept returns today.
+```
+
+Readers have to find the policy status and today's procedure in the same sentence.
+
+**Do**
+
+```markdown
+We are considering barcode scanning. You can accept returns without a
+barcode today.
+```
+
+Each sentence answers one question.
 
 ## 5. Format
 
-창구를 닫기 전에 보관함을 잠근다. 잠금에 실패하면 당직자에게 연락하고
-창구에서 기다린다.
+Staff lock the storage cabinet before closing the desk. If the lock fails,
+they contact the person on duty and wait at the desk.
 
 **Don’t**
 
 ```markdown
-- 마감 전 잠금 완료
-- 실패 시 당직 연락 및 대기
+- Lockup before closing
+- On-duty contact and wait if unsuccessful
 ```
 
-무엇을 잠그고 어디서 기다리는지 항목만 읽어서는 알기 어렵습니다.
+The fragments leave readers to infer what to lock and where to wait.
 
 **Do**
 
 ```markdown
-- 창구를 닫기 전에 보관함을 잠급니다.
-- 잠금에 실패하면 당직자에게 연락하고 창구에서 기다립니다.
+- Lock the storage cabinet before closing the desk.
+- If the lock fails, contact the person on duty and wait at the desk.
 ```
 
-조건과 행동을 한 항목에서 읽을 수 있습니다.
+Each item gives the condition or timing alongside the action.
 
 **Better**
 
 ```markdown
-- **정상 마감** — 창구를 닫기 전에 보관함을 잠급니다.
-- **잠금 실패** — 당직자에게 연락하고 창구에서 기다립니다.
+- **Normal closing** — Lock the storage cabinet before closing the desk.
+- **Lock failure** — Contact the person on duty and wait at the desk.
 ```
 
-상황을 나타내는 말만 강조하면 필요한 항목을 바로 찾을 수 있습니다.
+The labels let staff jump to the item for their situation.
 
 ## 6. Accuracy of meaning
 
-### 예약 대상과 기한
+### Reservation eligibility and deadline
 
-자리가 나면 대기 순서에 따라 한 명에게 이메일을 보낸다.
-발송 시각부터 30분 동안 그 사람만 해당 좌석을 예약할 수 있다.
+When a seat opens, email one person in waitlist order. Only that person can
+reserve the seat during the 30 minutes after the email is sent.
 
 **Don’t**
 
 ```markdown
-자리가 나면 대기자에게 이메일을 보냅니다.
-30분 안에 예약할 수 있습니다.
+When a seat opens, email someone on the waitlist. There are 30 minutes
+to reserve the seat.
 ```
 
-누구에게 예약 권한이 있고 언제부터 30분을 세는지 불분명합니다.
+Readers have to infer who may reserve the seat and when the clock starts.
 
 **Do**
 
 ```markdown
-자리가 나면 대기 순서에 따라 한 명에게 이메일을 보냅니다.
-메일 발송 시각부터 30분 동안
-그 사람만 해당 좌석을 예약할 수 있습니다.
+When a seat opens, email one person in waitlist order. For 30 minutes
+after the email is sent, only the recipient can reserve that seat.
 ```
 
-발송 순서와 예약 대상, 기한이 모두 드러납니다.
+The wording gives the notification order, eligibility, and deadline.
 
 **Better**
 
 ```markdown
-자리가 나면 대기 순서에 따라 한 명에게 이메일을 보냅니다.
+When a seat opens, email one person in waitlist order.
 
-- **예약 대상** — 메일을 받은 사람만 해당 좌석을 예약할 수 있습니다.
-- **예약 기한** — 메일 발송 시각부터 30분입니다.
+- **Eligibility** — Only the recipient can reserve that seat.
+- **Deadline** — The reservation window closes 30 minutes after sending
+  the email.
 ```
 
-문의 내용에 따라 대상과 기한을 따로 찾을 수 있습니다.
+Each common question has an answer readers can find separately.
 
-### 반납일 표시 권고
+### Recommended return-date marking
 
-원래 봉투에 연필로 반납일을 적는 방법을 권장한다.
-글씨가 번지는 재질이면 꼬리표를 써도 된다.
+Writing the return date in pencil on the original envelope is recommended.
+If the writing would smudge on that surface, a tag is allowed.
 
 **Don’t**
 
 ```markdown
-1. 원래 봉투에 연필로 반납일을 적으세요.
-   글씨가 번지는 재질이면 꼬리표를 써도 됩니다.
+1. Write the return date in pencil on the original envelope.
+   You may use a tag if the writing would smudge on that surface.
 ```
 
-번호와 명령형 어미 때문에 권고가 필수 절차처럼 읽힙니다.
+The numbered instruction turns the recommendation into a required step.
 
 **Do**
 
 ```markdown
-### 반납일 표시
+### Marking the return date
 
-원래 봉투에 연필로 반납일을 적는 것을 권장합니다.
-글씨가 번지는 재질이면 꼬리표를 써도 됩니다.
+We recommend writing the return date in pencil on the original envelope.
+You may use a tag if the writing would smudge on that surface.
 ```
 
-권고와 대안을 같은 절에 둡니다.
+The preferred method and permitted alternative stay together.
+
 
 ### Attachment limit and link preference
 
