@@ -1,4 +1,4 @@
-# Revision Examples
+# Principles in Practice
 
 These examples use fictional policies and systems. The [principles](principles.md)
 explain when to apply each technique.
@@ -67,13 +67,11 @@ Both current checks remain.
 **Better**
 
 ```markdown
-| Environment | What to verify |
-| --- | --- |
-| Local and CI | Use synthetic data to check rules and regressions. |
-| Production | Compare live totals with the ledger. |
+- **Local and CI** — Use synthetic data to verify calculation rules and check for regressions.
+- **Production** — Compare live totals with the ledger.
 ```
 
-The table is useful when operators look up the check by environment.
+Operators can find each check by environment.
 
 ### A constraint that still applies
 
@@ -100,14 +98,14 @@ The trigger, restriction, and reason stay together.
 
 ## 3. Information hierarchy
 
-Both environments use a fresh export. Development uses a fixture.
-Production checks row counts and flags missing items.
+Both environments start with a fresh export. In development, build a test
+fixture from that export. In production, check row counts and flag missing items.
 
 **Don’t**
 
 ```markdown
 - Use a fresh export for every environment.
-- Use a fixture in development.
+- Build a test fixture from the export in development.
 - Check row counts in production.
 - Flag missing items in production.
 ```
@@ -119,7 +117,7 @@ The list mixes a shared prerequisite with environment-specific checks.
 ```markdown
 Use a fresh export for every environment.
 
-- **Development** — Use a fixture.
+- **Development** — Build a test fixture from the export.
 - **Production** — Check row counts and flag missing items.
 ```
 
@@ -130,7 +128,7 @@ The prerequisite sits above two peer items.
 ```markdown
 Use a fresh export for every environment.
 
-- **Development** — Use a fixture.
+- **Development** — Build a test fixture from the export.
 - **Production**
   - Check row counts.
   - Flag missing items.
@@ -168,23 +166,23 @@ The heading names the problem. The body gives the trigger and action together.
 
 ### Separate reader questions
 
-Returns staff need to know whether barcode scanning is planned and whether
-they can accept a return today.
+Returns staff need to know whether they can accept an item without a
+barcode and where to put damaged items after acceptance.
 
 **Don’t**
 
 ```markdown
-Although we are considering barcode scanning, you do not need a barcode
-to accept returns today.
+You can accept returns without a barcode, with damaged items going in
+the inspection bin.
 ```
 
-Readers have to find the policy status and today's procedure in the same sentence.
+The trailing phrase buries a handling instruction inside the eligibility rule.
 
 **Do**
 
 ```markdown
-We are considering barcode scanning. You can accept returns without a
-barcode today.
+You can accept returns without a barcode. Put damaged returns in the
+inspection bin after accepting them.
 ```
 
 Each sentence answers one question.
@@ -244,19 +242,7 @@ When a seat opens, email one person in waitlist order. For 30 minutes
 after the email is sent, only the recipient can reserve that seat.
 ```
 
-The wording gives the notification order, eligibility, and deadline.
-
-**Better**
-
-```markdown
-When a seat opens, email one person in waitlist order.
-
-- **Eligibility** — Only the recipient can reserve that seat.
-- **Deadline** — The reservation window closes 30 minutes after sending
-  the email.
-```
-
-Each common question has an answer readers can find separately.
+The second sentence keeps the recipient's exclusive access and its time limit together.
 
 ### Recommended return-date marking
 
