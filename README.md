@@ -56,17 +56,10 @@ Codex can select `better-docs` for standalone drafting, editing, and review.
 Use `$better-docs` to select it directly. For example, ask it to review a
 runbook for a new operator and leave the file unchanged.
 
-The former `context-free-engineering-writing` name and skill file still
-forward to `better-docs`. For a selective installation, include both
-`skills/better-docs` and `skills/context-free-engineering-writing` to keep
-that compatibility path. If you maintain an older copy in a separate
-skill root, update it to the forwarding entry so its old description
-does not compete for automatic selection.
-
-Skul 0.4.3 translates the forwarding entry to Claude Code with
-`disable-model-invocation: true`. Claude Code can select `better-docs`
-automatically or run it as `/better-docs`. For a manual Claude Code
-installation, set that frontmatter field on the forwarding entry.
+The former `$context-free-engineering-writing` command has been retired.
+Use `$better-docs` for explicit requests and `skills/better-docs` for selective
+installation. Claude Code can select the skill automatically or run it as
+`/better-docs`.
 
 ## Update and edit
 
