@@ -1,4 +1,4 @@
-# Revision Examples
+# Principles in Practice
 
 These examples use fictional policies and systems. The [principles](principles.md)
 explain when to apply each technique.

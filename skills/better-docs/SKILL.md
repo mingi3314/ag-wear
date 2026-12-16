@@ -8,9 +8,9 @@ description: Draft, review, or revise standalone documents such as guides, runbo
 
 Use the language requested for the deliverable.
 
-- **Draft** from available decisions and evidence. Surface unresolved points where they affect the reader.
+- **Draft** from confirmed decisions and available evidence. Omit unresolved points from the document by default. State an open point where it affects a reader's decision or action, or where the document is meant to track open questions. Raise unresolved points separately in your reply only when they need the user's input or attention.
 - **Review** against a realistic reader task. Cite the passage, explain its likely consequence, and suggest a focused improvement. Leave the source unchanged unless the user asks for edits.
-- **Revise** within the requested scope. Compare the original and revised guidance in a normal case and a relevant exception.
+- **Revise** within the requested scope. Apply the same rules for unresolved points as when drafting. Compare the original and revised guidance in a normal case and a relevant exception.
 
 ## Make the document usable
 
