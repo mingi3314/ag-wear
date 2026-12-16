@@ -50,17 +50,23 @@ To install only skills, add one `--include skills/<name>` per selected skill.
 Inspect and back up existing skill directories or links before allowing Skul
 to replace them. Restart the coding tool if new skills do not appear.
 
-## Experimental document skill
+## Document writing
 
-Use `$better-docs` in Codex to draft or revise a standalone document, or to
-review it in place. For example, ask `Use $better-docs to review this runbook
-for a new operator. Leave the file unchanged.`
+Codex can select `better-docs` for standalone drafting, editing, and review.
+Use `$better-docs` to select it directly. For example, ask it to review a
+runbook for a new operator and leave the file unchanged.
 
-Codex keeps the skill available for explicit invocation and excludes it from
-automatic selection. Skul 0.4.3 translates the policy to Claude Code's
-`disable-model-invocation: true`, where you invoke it with `/better-docs`.
-That translation applies to installs through Skul. For a manual Claude Code
-install, set that frontmatter field yourself.
+The former `context-free-engineering-writing` name and skill file still
+forward to `better-docs`. For a selective installation, include both
+`skills/better-docs` and `skills/context-free-engineering-writing` to keep
+that compatibility path. If you maintain an older copy in a separate
+skill root, update it to the forwarding entry so its old description
+does not compete for automatic selection.
+
+Skul 0.4.3 translates the forwarding entry to Claude Code with
+`disable-model-invocation: true`. Claude Code can select `better-docs`
+automatically or run it as `/better-docs`. For a manual Claude Code
+installation, set that frontmatter field on the forwarding entry.
 
 ## Update and edit
 

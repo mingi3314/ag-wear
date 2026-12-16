@@ -1,20 +1,17 @@
 ---
 name: better-docs
-description: Draft, review, or revise standalone documents so readers can find and act on information without the preceding conversation.
+description: Draft, review, or revise standalone documents such as guides, runbooks, specifications, decision records, issues, and PR descriptions for readers who lack the preceding discussion.
 ---
 # Better Docs
 
-Start with the reader's task and the document's purpose. Put the behavior, decision, or first action where the reader needs it. Supply the necessary premises before they are used and keep conditions and exceptions close to the claims they qualify. Use the reader's domain vocabulary and name the actor when ownership changes.
+Start with the reader's task. Put the behavior, decision, or next action where the reader looks for it. Give readers the premises they need at the point of use, using the technical vocabulary they already know.
 
-- **Organize for retrieval.** Use short, distinct headings with the topic first. Give peer bullets the same job and nest details under the item they qualify. Number ordered steps. Write independent conditions as short, complete bullets. Use prose for a chain of reasoning. Use a table when side-by-side comparison makes a decision easier.
-- **Keep related thoughts together.** Give a paragraph one main thought. Split independently consulted rules into bullets and keep a reason with its consequence. Give separate sentences to answers readers use for different decisions, such as the status of a proposal and what they can do today.
-- **Describe the applicable design.** Drop repeated setup, previews of what follows, and reminders of shared rules already clear from a nearby reference. Keep evidence, conditions, exceptions, and open questions that can change a reader’s decision. Put editing notes in the accompanying response only when they matter to the user. Keep the deliverable focused on its readers. A decision record can carry relevant history. For choices about what a document should own or summarize, read [Document scope](references/scope.md).
-- **Preserve meaning.** Check the actor, trigger, scope, exception, and level of obligation against the source. Keep obligations, recommendations, unresolved proposals, and adopted decisions distinct in both prose and structure. If you move a recommendation into a list of steps, mark it as recommended where it appears. An imperative or an unchecked item in a required sequence can make an optional action seem mandatory. When a dense passage or example needs restructuring, read [Revision examples](references/revision-examples.md).
+Group items at the same level by the same criterion. Keep conditions and exceptions near the rule they qualify, and keep causes with their effects. Choose headings, prose, lists, or tables according to what readers need to find, follow, or compare. State the current procedure and retain history where readers need it to assess a decision.
 
-## Match the request
+Check the source before changing meaning. Preserve actors, triggers, scope, exceptions, and certainty. Label a recommendation where it appears, especially if you move it into a required procedure. Keep current policy and proposals distinct. Use the conversation to recover relevant premises while keeping private discussion out of the deliverable.
 
-- **Draft** from the available decisions and evidence. Identify unresolved points where they affect the reader.
-- **Review** the existing document in place. Identify where readers would get stuck or make the wrong decision. Cite the relevant passage or section and suggest a focused improvement. Leave the source unchanged unless the user asks for edits.
-- **Revise** within the requested scope and preserve the source's meaning.
+- **Draft** from available decisions and evidence. Surface unresolved points where they affect the reader.
+- **Review** against a realistic reader task. Point to the passage, explain the likely consequence, and suggest a focused improvement. Leave the source unchanged unless the user asks for edits.
+- **Revise** within the requested scope. Test the result against a normal case and a relevant exception to see whether readers reach the same decision.
 
-Read the document as someone who missed the discussion. Try to locate an answer and apply it to a normal case and a relevant exception. Add an example when it helps the reader apply a rule or understand a relationship.
+Read [Principles](references/principles.md) when audience depth, document scope, policy ownership, or several interacting review criteria need judgment. Read [Examples](references/examples.md) when a concrete rewrite would help with hierarchy, sentence flow, recommendation strength, or format.
