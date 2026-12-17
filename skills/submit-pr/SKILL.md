@@ -13,4 +13,4 @@ Use `gh` to create the pull request.
 
 ## PR Description
 
-Read and apply [explain-clearly](../explain-clearly/SKILL.md) when drafting the PR body. Explain the reason for the change and its resulting behavior. Give reviewers the evidence and material tradeoffs they need to assess the approach, along with the checks actually run and any important verification limits.
+Read and apply [better-docs](../better-docs/SKILL.md) when drafting the PR body. Explain the reason for the change and its resulting behavior. Give reviewers the evidence and material tradeoffs they need to assess the approach, along with the checks actually run and any important verification limits.

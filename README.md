@@ -47,6 +47,9 @@ Use `--root-instruction-mode replace` only when this bundle should replace the
 entire instruction file.
 
 To install only skills, add one `--include skills/<name>` per selected skill.
+Include `skills/better-docs` when selecting `skills/submit-pr` or
+`skills/create-github-issue` so their body-writing links resolve within the
+same skill root.
 Inspect and back up existing skill directories or links before allowing Skul
 to replace them. Restart the coding tool if new skills do not appear.
 
