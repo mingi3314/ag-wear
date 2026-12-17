@@ -17,7 +17,7 @@ Give the issue a concrete title describing the problem or desired outcome. Prefe
 - Who is affected and how. For a bug, the observed failure and its impact can be enough. State agreed outcomes, but do not derive acceptance criteria from an unapproved proposal, even in broader terms.
 - Essential evidence or constraints, such as a reproduction, code link, or established requirement, when useful.
 
-Read and apply [explain-clearly](../explain-clearly/SKILL.md) when drafting the issue body. A short paragraph or a few bullets often suffice; omit empty sections, speculative checklists, and repetition. Follow applicable repository templates without padding optional sections.
+Read and apply [better-docs](../better-docs/SKILL.md) when drafting the issue body. A short paragraph or a few bullets often suffice; omit empty sections, speculative checklists, and repetition. Follow applicable repository templates without padding optional sections.
 
 ## Leave solution design with the implementer
 
