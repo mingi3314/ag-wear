@@ -41,12 +41,7 @@ Do not add features, fix bugs, change schemas, change public contracts, or impro
 3. Check test coverage before editing production code.
    - Inspect whether existing tests cover the selected targets and the behavior invariants.
    - If coverage is sufficient, run the relevant tests first to establish a baseline.
-   - Apply the [test-safety checkpoint](references/test-safety.md#when-to-stop-and-ask) when new behavior tests are needed before editing. Ask for approval in Korean using the format in "Human Checkpoint".
-   - Do not add missing behavioral tests without user confirmation when the user asked for refactoring only.
-   - Existing test maintenance caused by the refactor, such as import updates or renamed helper references, does not require a separate checkpoint.
-
-3a. Optional test addition checkpoint.
-   - Prefer characterization or behavior tests that capture current observable behavior.
+   - Where coverage falls short, add focused tests for current observable behavior within the agreed scope. Respect any limits on test changes. If the behavior to preserve is unclear, resolve that question before changing it.
    - Run the new tests before refactoring. They should pass against the current implementation unless they intentionally expose an already-known bug; do not proceed with a failing baseline without explaining it.
    - For legacy or poorly tested code, read `references/legacy-code.md`.
 
@@ -64,36 +59,12 @@ Do not add features, fix bugs, change schemas, change public contracts, or impro
 
 6. Report.
    - Summarize the refactoring targets and structural changes.
-   - Note any tests added after user approval.
+   - Note any coverage added.
    - List verification commands and outcomes.
    - Call out residual risks, unverified behavior, or follow-up refactoring candidates.
 
-## Human Checkpoint
-
-Use this Korean format when the selected refactor needs missing behavior tests. Do not replace it with an English summary, even when the surrounding conversation or task prompt is in English:
-
-```text
-다음 리팩토링 대상을 확인했습니다:
-- <대상>
-
-보호해야 할 동작 또는 invariant:
-- <관찰 가능한 동작 또는 invariant>
-
-현재 확인한 테스트:
-- <테스트 파일 또는 케이스>
-
-부족한 테스트 커버리지:
-- <누락된 시나리오>
-
-리팩토링 전에 추가가 필요한 테스트:
-- <테스트 이름 또는 시나리오>
-
-현재 테스트만으로는 이 리팩토링의 동작 보존을 충분히 검증하기 어렵습니다.
-위 테스트를 먼저 추가한 뒤 리팩토링을 계속 진행해도 될까요?
-```
-
 ## References
 
-- Read `references/test-safety.md` for coverage assessment, high-risk behavior, and the human checkpoint criteria.
+- Read [test safety](references/test-safety.md) for coverage assessment and high-risk behavior.
 - Read `references/legacy-code.md` when the target is poorly tested, tightly coupled, or difficult to characterize.
 - Read `references/tactics.md` when selecting concrete refactoring moves.

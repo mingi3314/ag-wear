@@ -27,4 +27,4 @@ Use these outcomes when useful:
 
 Do not dismiss rare but catastrophic or silent failures merely for low frequency. Do not promote a theoretical possibility without a reachable production path. Prefer the least complex remedy that materially reduces expected loss.
 
-Default to analysis only. Do not modify code, post or resolve GitHub comments, or submit a review unless the user explicitly requests that action. Use the relevant GitHub skill for PR metadata, thread state, and writes.
+For a standalone assessment, default to analysis only. Within an authorized implementation, apply these criteria to guide repairs. Posting or resolving GitHub comments and submitting reviews each require authorization.

@@ -13,13 +13,11 @@ Existing coverage is sufficient when it:
 
 Coverage is not sufficient when tests only check construction, mocks, snapshots without meaningful assertions, broad happy paths that miss the target logic, or implementation details unrelated to the behavior being preserved.
 
-## When to Stop and Ask
-
-When a behavior-sensitive refactor needs new behavioral tests to verify that the affected invariants are preserved, stop before production-code edits and ask for approval to add the tests.
+## Match checks to the change
 
 Assess the available evidence against the behavior that could change. For business rules, state transitions, persistence, external payloads, authorization, financial calculations, retries, idempotency, and concurrency, check whether existing verification exercises the affected paths and demonstrates the invariants at risk.
 
-It is usually acceptable to continue without a checkpoint for purely mechanical changes where static tooling provides strong protection, such as local renames, import moves, extracting a private helper without changing expressions, or updating tests after a symbol move.
+Static tooling may suffice for mechanical changes such as local renames or import moves.
 
 ## Proposed Test Types
 
@@ -47,16 +45,3 @@ For auth and permissions, protect:
 For migrations and persistence, protect:
 
 - Read/write compatibility, query filters, default values, ordering, uniqueness assumptions, and backfill behavior.
-
-## Checkpoint Content
-
-When asking for permission, write the user-facing checkpoint in Korean and include:
-
-- Selected refactoring target.
-- Behaviors or invariants that need protection.
-- Existing tests found.
-- Missing scenarios.
-- Proposed tests to add.
-- Why the refactor should not proceed without that coverage.
-
-Do not ask a vague question such as "Should I add tests?" Make the risk and proposed safety net concrete.

@@ -20,13 +20,7 @@ Review changed code from distinct perspectives. Preserve every meaningful observ
 
 ## Review perspectives
 
-For a small, obvious change, apply all perspectives directly. For a nontrivial change, run these three read-only reviewers independently and synthesize their results:
-
-- `pr_v2_failure_reviewer`: Find what can break because of the change and follow plausible failure paths.
-- `pr_v2_maintainer_reviewer`: Find where a teammate without the author's context would struggle to build an accurate mental model.
-- `pr_v2_decision_reviewer`: Reconstruct and evaluate the decisions expressed by the change.
-
-Give reviewers the user request, established requirements and constraints, base, head, and repository location. Pass the review contract and relevant perspective instructions to every reviewer. Use a fresh subagent for each perspective and let each inspect the raw change independently; do not seed one reviewer with another's conclusions. If capacity is limited, run perspectives in waves instead of reusing a reviewer. If the custom reviewers are unavailable, use generic subagents with the same perspectives. Add a bounded specialist only when the change presents a material domain-specific risk. Do not create recursive fan-out.
+Use the following perspectives to examine the requested scope. For a focused review, concentrate on the question raised and its consequences.
 
 ### Failure perspective
 
@@ -36,7 +30,7 @@ Look for incorrect behavior, regressions, unsafe boundaries, broken contracts, a
 
 Read as a teammate who does not share the author's context. Notice where understanding requires rereading, guesswork, or distant context. Explain what creates that friction and what intent, responsibility, state, or invariant the code fails to communicate.
 
-For every changed element with callers or consumers, review outside-in before reading its implementation. Inspect only the consumer-visible name, signature, types or documentation, and call sites; record what a caller would reasonably infer and where usage feels awkward or requires hidden knowledge. Then read the implementation and compare its actual contract with that initial model. Report mismatches, hidden obligations, and avoidable call-site friction instead of rationalizing them with implementation knowledge.
+Compare what callers can infer from names, signatures, documentation, and usage with the actual contract. Report mismatches, hidden obligations, and avoidable call-site friction.
 
 Treat meaningful comprehension cost as a finding even when no current defect is proven. Distinguish it from personal style preference.
 
