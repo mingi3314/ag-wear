@@ -50,6 +50,15 @@ To install only skills, add one `--include skills/<name>` per selected skill.
 Include `skills/better-docs` when selecting `skills/submit-pr` or
 `skills/create-github-issue` so their body-writing links resolve within the
 same skill root.
+
+For direct use, invoke `$discuss-build-review` or `$pr-review-v2` explicitly in
+Codex. When installing selectively, keep linked skills in the same root.
+
+- `pr-review-v2` uses `simplify-design` and `evaluate-review-feedback`.
+- `discuss-build-review` uses all three of those skills plus `explain-clearly`
+  and `track-pr-follow-ups`. To draft or file GitHub issues for follow-up work,
+  also install `create-github-issue` and `better-docs`.
+
 Inspect and back up existing skill directories or links before allowing Skul
 to replace them. Restart the coding tool if new skills do not appear.
 

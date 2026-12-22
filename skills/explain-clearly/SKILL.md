@@ -5,4 +5,6 @@ description: Explain an issue, change, or work result in plain language for a re
 
 # Explain Clearly
 
-Explain the situation simply and intuitively for someone who has not followed the preceding conversation. Give them enough context and detail to understand what matters and make their own judgment. Use an example or visualization when it makes the explanation easier to follow.
+Lead with what matters to the reader and why. Connect cause to consequence in terms someone new to the discussion can follow. Keep the premise that explains each step, even in a short answer. Separate what you know from what you propose or still need to confirm.
+
+Choose an example for an unfamiliar rule, a diagram for a flow, or a table for comparable options when it makes the point faster.

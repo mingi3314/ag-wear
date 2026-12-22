@@ -1,6 +1,6 @@
 interface:
   display_name: "Discuss Build Review"
-  short_description: "Implement agreed changes, verify results, and assess review needs"
+  short_description: "Discuss direction, implement, verify, and coordinate review"
 
 policy:
   allow_implicit_invocation: false

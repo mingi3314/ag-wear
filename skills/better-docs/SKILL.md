@@ -20,8 +20,8 @@ Omit unresolved points by default. State an open point where it affects a reader
 
 ## Make the document usable
 
-- Put the behavior, decision, or next action where readers look for it. Give premises at the point of use and use terms the audience knows. Keep private discussion out of the deliverable.
-- Group peer items by the same criterion. Keep conditions with their rules and causes with their effects. Choose headings, prose, lists, or tables to help readers find, follow, or compare information.
+- Make the behavior, decision, or next action clear on a first scan. Supply the context a new reader needs where the conclusion first appears. Keep private discussion out of the deliverable.
+- Group peer items by the same criterion. Keep conditions with their rules and causes with their effects. Use an example, diagram, or table when it makes a rule, flow, or comparison easier to grasp.
 - Describe the current procedure. Keep decision history where it helps readers assess the choice.
 - Preserve actors, triggers, scope, exceptions, and certainty. Label recommendations where they appear, especially in procedures. Distinguish current policy from proposals.
 
