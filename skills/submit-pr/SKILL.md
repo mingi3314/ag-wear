@@ -15,7 +15,7 @@ Use `gh` to create the pull request.
 
 Read and apply [better-docs](../better-docs/SKILL.md) when drafting the PR body. Check the title and body against the actual diff and available evidence. Label relevant inferences and omit unsupported details.
 
-Name the affected area and the change in the title. Briefly explain the problem and its impact. Make clear in prose alone how behavior changes and who or what is affected. For a refactor, name the structural change, its purpose, and the behavior it preserves. Keep any condition, exclusion, or rollout dependency that changes that conclusion in the opening. For a small change, build on the title in a few sentences without extra headings or repetition.
+Name the affected area and the change in the title. Read the title and first sentence together. Can a reviewer tell what problem the change addresses and why it matters? If the next sentence explains why an opening example matters, lead with that explanation. Keep the example only if it adds insight. Make clear in prose alone how behavior changes and who or what is affected. For a refactor, name the structural change, its purpose, and the behavior it preserves. Keep conditions, exclusions, and rollout dependencies that change the conclusion up front. Put deployment steps with the implementation details. For a small change, build on the title in a few sentences without extra headings or repetition.
 
 ## Support the review
 
@@ -29,6 +29,6 @@ Distinguish what added tests assert from what execution records confirm. Report 
 
 When reviewers would have to piece together branches, merges, or retries across steps or actors, place a small Mermaid diagram beside the relevant explanation. Use a table or list for simple comparisons across conditions. Prose usually suffices for a small change.
 
-Focus on one question. Trace a concrete input or action to an observable outcome. Aim for 4–8 nodes and prefer a left-to-right layout when it reads easily. Keep key exceptions and limits in the prose without repeating the diagram step by step.
+Focus each diagram on one question. Trace a concrete input or action to an observable outcome. Aim for 4–8 nodes and prefer a left-to-right layout when it reads easily. Keep key exceptions and limits in the prose without repeating the diagram step by step.
 
 Check each arrow, branch, and guarantee against the evidence. Omit unsupported outcomes. For example, a wait limit alone does not establish success at timeout.

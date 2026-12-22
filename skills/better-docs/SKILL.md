@@ -20,8 +20,9 @@ Omit unresolved points by default. State an open point where it affects a reader
 
 ## Make the document usable
 
-- Use progressive disclosure. Lead with the behavior, decision, or next action and the scope a new reader needs to interpret it on a first scan. Put supporting details and evidence where readers can find them later. Keep private discussion out of the deliverable.
-- Use short Markdown headings to distinguish topics readers look up separately. Group items by one criterion at a time. Use one bullet per point readers check independently. Write short, complete sentences, splitting long ones within the bullet. State shared context once. Bold key terms when they help readers find the right case.
+- Use progressive disclosure. Build on the title in the first sentence. Give new readers the behavior, decision, or next action, its scope, and any conditions that change the conclusion up front. If an example or exception needs context, introduce the situation or rule first. Put supporting details and evidence where readers can find them later. Keep private discussion out of the deliverable.
+- Use readers’ questions to organize the content. Make topics and their hierarchy clear from short Markdown headings alone. Give sibling headings parallel phrasing and a similar level of detail. Phrase headings as questions when that suits the format, as in an FAQ.
+- Group items by one criterion at a time. Use one bullet per point readers check independently. Write short, complete sentences, splitting long ones within the bullet. State shared context once. Bold key terms when they help readers find the right case.
 - Keep conditions and exceptions with their rules and causes with their effects. Use an example, diagram, or table when it makes a rule, flow, or comparison easier to grasp.
 - Describe the current procedure. Keep decision history where it helps readers assess the choice.
 - Preserve actors, triggers, scope, exceptions, and certainty. Label recommendations where they appear, especially in procedures. Distinguish current policy from proposals.
