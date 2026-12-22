@@ -5,27 +5,19 @@ description: Draft or file concise GitHub issues when the user wants to record a
 
 # Create GitHub Issue
 
-Help someone who missed the discussion recognize the issue in a list and understand what needs attention when they open it. Keep registration lightweight so recording deferred work does not expand the active task.
+Read and apply [better-docs](../better-docs/SKILL.md) when drafting the issue body. Follow repository templates without padding optional sections.
 
-## Describe the problem concisely
+## Make the work recognizable
 
-Use the conversation and evidence already available. Inspect only what is needed to make the issue accurate and understandable; registration does not require a root-cause investigation or solution design. Distinguish observations from hypotheses and material unknowns.
+Name the affected behavior and the distinguishing symptom, desired change, or open question in the title. “Should guests keep access to shared files after a project is archived?” leaves the decision open. “When should guest access end?” assumes it must end.
 
-Name the affected behavior in the title and include the symptom, desired change, or question that distinguishes this issue from similar ones. For example, “Should guests keep access to shared files after a project is archived?” leaves the decision open. “Revoke guest access on archive” implies it is settled.
+In the first paragraph, explain what happens, when, and how it affects people or systems. Describe the agreed experience or ask the open question without assuming an answer. Include limits that change how readers understand the outcome. Describe exclusions as limits of this change without making future guarantees. A simple bug may need only the symptom and impact.
 
-Open the body with what happens or is missing, when it matters, and how it affects people or systems. For a simple bug, the observation and impact can be enough. If an outcome is agreed, state it alongside the current gap. If the work is to investigate or decide, identify the question to answer.
+## Give the next person enough to act and verify
 
-Include evidence such as a reproduction, code link, or established requirement when it helps someone assess the issue.
+Use existing evidence. Inspect only what accuracy requires. Add examples or links only when they help someone reproduce the problem, verify the agreed outcome, or check what must stay unchanged. Separate observations from hypotheses. Keep open points only if they affect the next decision or action.
 
-Read and apply [better-docs](../better-docs/SKILL.md) when drafting the issue body. A short paragraph or a few bullets often suffice; omit empty sections, speculative checklists, and repetition. Follow applicable repository templates without padding optional sections.
-
-## Leave solution design with the implementer
-
-Do not make an implementation plan, choose an architecture, or prescribe code changes as part of registration. Describe agreed success criteria through observable behavior or concrete effects on understanding and maintaining the code.
-
-Preserve explicit user requirements and agreed design decisions, including material reasons. Retain existing technical clues or possible approaches only when useful; distinguish confirmed facts from hypotheses and optional ideas from requirements. Do not invent approaches to fill out an issue. If the user explicitly requests implementation guidance, honor that scope and distinguish proposals from settled decisions.
-
-Permission to file an issue alone does not settle a proposed solution. Do not derive acceptance criteria from an unapproved proposal, even in broader terms. Preserve the scope of an approved draft.
+Preserve explicit requirements, agreed designs, and their reasons. Leave implementation choices open unless guidance is requested. Permission to file does not approve a proposed solution. Label useful proposals as such and never turn them into requirements or acceptance criteria, even in broader terms. Preserve the scope of an approved draft.
 
 ## Draft or file within scope
 

@@ -11,8 +11,12 @@ Use `gh` to create the pull request.
 - Write the PR title and body in Korean.
 - Find and follow the repository's pull request template (`.github/PULL_REQUEST_TEMPLATE.md`) if one exists.
 
-## PR Description
+## Show what changes
 
-Read and apply [better-docs](../better-docs/SKILL.md) when drafting the PR body. Check the body against the actual diff. Lead with the problem, what changed, and who is affected. Explain why the approach works and any tradeoff that matters to review. State what the checks demonstrated and where important uncertainty remains.
+Read and apply [better-docs](../better-docs/SKILL.md) when drafting the PR body. Check the title and body against the actual diff and available evidence. Label relevant inferences and omit unsupported details.
 
-For example, “Two refunds on one payment caused the report to count the payment twice. The report now totals refunds per payment before joining, so each payment contributes once. The regression test covers two refunds. Historical reports have yet to be checked.”
+Name the affected area and the change in the title. Open with the problem, who or what it affects, and why the change matters. Show how the experience or behavior changes. For a refactor, name the structural change, its purpose, and the behavior it preserves. Keep any condition, exclusion, or rollout dependency that changes that conclusion in the opening.
+
+## Support the review
+
+Add only what reviewers need to assess the diff, such as why the design works, which tradeoffs matter, or what must ship first. Distinguish what added tests assert from what execution records confirm. Report only verified results and flag material gaps. For small changes, build on the title in a few sentences without repeating it. For a complex flow, use an example or diagram if it makes the behavior easier to check. Keep conclusions visible and collapse only long raw output worth retaining.
