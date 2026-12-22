@@ -11,6 +11,6 @@ Explain whether a separate change must land first or whether that order is prefe
 
 For work tracked separately, prefer the repository responsible for it. An unresolved product rule belongs where the team tracks policy decisions. For GitHub issues, use the `create-github-issue` skill to check for duplicates and to draft or file the issue. Link the filed or reused issue to the relevant PR, parent issue, or established project as appropriate.
 
-For implementation tasks, continue through verification and summarize the change and checks in the handoff. Include links and explain why separately tracked work has its own scope. Identify any remaining dependencies that affect rollout.
+Explain why separate work has its own scope, link any tracked items, and identify rollout dependencies.
 
 For example, a PR that starts a product subscription after its first paid purchase can meet that goal while a separate policy issue decides whether the product should offer free trials. Keep the paid purchase guarantees in the PR and record the unresolved eligibility decision in the policy tracker.

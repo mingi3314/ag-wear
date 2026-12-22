@@ -1,30 +1,28 @@
 ---
 name: evaluate-review-feedback
-description: Critically evaluate existing PR or code-review feedback before acting on it. Verify the claimed mechanism, production reachability, contract impact, operational risk, and change-induced complexity; recommend accepting, simplifying, documenting, deferring, escalating upstream, or rejecting the feedback. Use when deciding whether review comments are valid, correctly prioritized, or worth implementing, including requests for an adversarial or production-minded second opinion.
+description: Evaluate potential findings before reporting them or received feedback before acting. Check accuracy, reachability, impact, priority, and the cost of proposed remedies.
 ---
 
 # Evaluate Review Feedback
 
-Evaluate the review claim and its proposed remedy with equal skepticism. Optimize for production value, not theoretical completeness.
+Reviewers decide whether a finding is worth sharing. Authors independently decide whether and how to act on received feedback. Apply the relevant criteria yourself in either role. A valid problem can merit attention even when the suggested remedy costs too much.
 
-## Workflow
+For example, if a caller can silently lose a failed write, report the loss even if a proposed retry queue is excessive. If the caller already handles errors, propagating the failure may suffice.
 
-1. Pin the exact code revision and supported versions. Distinguish explicit public contracts, test-backed behavior, and reviewer expectations; do not treat them as equivalent.
-2. Split each comment into its claimed mechanism, prerequisites, impact, and requested remedy.
-3. Verify mechanism and production reachability separately. Prefer exact-version upstream source and a real dependency reproduction when they matter; treat mocks as control-flow evidence only.
-4. Assess the unmodified risk from reachability, incident-conditioned likelihood, impact, blast radius, detectability, and recovery difficulty. State assumptions instead of inventing probabilities.
-5. Compare remedies, including no change, a smaller fix, contract clarification, and an upstream solution. Judge net value as risk reduced minus regression risk and maintenance cost; do not privilege the reviewer's proposed remedy. Account for new states, concurrency or cancellation paths, compatibility, and tests.
-6. Separate factual validity, priority, and recommended action. Explain the decisive evidence and remaining uncertainty.
+## Evaluation criteria
 
-Use these outcomes when useful:
+- **Facts.** Check the relevant revision and supported versions. Distinguish public contracts, tested behavior, and expectations.
+- **Reachability.** Verify the mechanism and its prerequisites separately. For runtime claims, trace a plausible production path. When dependency behavior matters, prefer matching upstream source and a real reproduction. Mocks only show control flow. For comprehension costs, identify the task and the hidden obligation or missing context.
+- **Impact.** Consider likelihood under failure conditions, severity, blast radius, detectability, and recovery. Keep rare catastrophic or silent failures visible. State assumptions where evidence runs out.
+- **Remedy.** Compare leaving the behavior alone, clarifying the contract, a smaller repair, or an upstream fix. Weigh the benefit against regression risk and maintenance costs such as new states, cancellation paths, compatibility obligations, and tests.
+
+Explain the decisive evidence and remaining uncertainty. Keep validity, priority, and recommended action separate. Authors may use these outcomes when useful.
 
 - `ACCEPT`: implement substantially as requested.
 - `ACCEPT_SIMPLIFIED`: address the issue with a smaller change.
-- `CONTRACT_ONLY`: clarify or weaken the contract rather than add code.
+- `CONTRACT_ONLY`: clarify the contract or seek agreement to revise it.
 - `DEFER_NEEDS_EVIDENCE`: require stronger reachability or operational evidence.
 - `UPSTREAM`: avoid local complexity until the dependency provides the needed primitive.
 - `REJECT`: the claim or its prerequisites do not hold.
 
-Do not dismiss rare but catastrophic or silent failures merely for low frequency. Do not promote a theoretical possibility without a reachable production path. Prefer the least complex remedy that materially reduces expected loss.
-
-Default to analysis only. Do not modify code, post or resolve GitHub comments, or submit a review unless the user explicitly requests that action. Use the relevant GitHub skill for PR metadata, thread state, and writes.
+For a standalone assessment, default to analysis only. Within an authorized implementation, apply these criteria to guide repairs. Posting or resolving GitHub comments and submitting reviews each require authorization.
