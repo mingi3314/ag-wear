@@ -15,8 +15,10 @@ Use `gh` to create the pull request.
 
 Read and apply [better-docs](../better-docs/SKILL.md) when drafting the PR body. Check the title and body against the actual diff and available evidence. Label relevant inferences and omit unsupported details.
 
-Name the affected area and the change in the title. Open with the problem, who or what it affects, and why the change matters. Show how the experience or behavior changes. For a refactor, name the structural change, its purpose, and the behavior it preserves. Keep any condition, exclusion, or rollout dependency that changes that conclusion in the opening.
+Name the affected area and the change in the title. Briefly explain the problem, its impact, and how behavior changes. For a refactor, name the structural change, its purpose, and the behavior it preserves. Keep any condition, exclusion, or rollout dependency that changes that conclusion in the opening. For a small change, build on the title in a few sentences without extra headings or repetition.
 
 ## Support the review
 
-Add only what reviewers need to assess the diff, such as why the design works, which tradeoffs matter, or what must ship first. Distinguish what added tests assert from what execution records confirm. Report only verified results and flag material gaps. For small changes, build on the title in a few sentences without repeating it. For a complex flow, use an example or diagram if it makes the behavior easier to check. Keep conclusions visible and collapse only long raw output worth retaining.
+When reviewers need to assess several topics, use Markdown headings that distinguish them, such as how the fix works and how it was verified. Explain design choices, tradeoffs, or release order only where they matter. Use an example or diagram if it clarifies a complex flow.
+
+Distinguish what added tests assert from what execution records confirm. Report only verified results and flag material gaps. When several checks or gaps matter, give each a bullet that states its scope and status. Keep conclusions visible and collapse only long raw output worth retaining.

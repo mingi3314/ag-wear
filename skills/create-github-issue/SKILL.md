@@ -11,7 +11,9 @@ Read and apply [better-docs](../better-docs/SKILL.md) when drafting the issue bo
 
 Name the affected behavior and the distinguishing symptom, desired change, or open question in the title. “Should guests keep access to shared files after a project is archived?” leaves the decision open. “When should guest access end?” assumes it must end.
 
-In the first paragraph, explain what happens, when, and how it affects people or systems. Describe the agreed experience or ask the open question without assuming an answer. Include limits that change how readers understand the outcome. Describe exclusions as limits of this change without making future guarantees. A simple bug may need only the symptom and impact.
+Open briefly with what happens, when, and who or what it affects. State the agreed outcome or ask the open question without assuming an answer. State limits that affect the outcome. Describe exclusions as limits of this change without making future guarantees. For a simple bug, the symptom and impact may suffice without headings or a recap.
+
+When several rules define the outcome, group them under Markdown headings that name distinct concerns, such as eligibility and delivery. Keep each condition and its expected result in the same bullet.
 
 ## Give the next person enough to act and verify
 
