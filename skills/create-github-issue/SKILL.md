@@ -1,31 +1,25 @@
 ---
 name: create-github-issue
-description: Draft or file concise GitHub issues when the user wants to record a bug or engineering task for later, leaving implementation design to the eventual implementer.
+description: Draft or file concise GitHub issues when the user wants to record a bug, engineering task, investigation, or open decision for later, leaving implementation design to the eventual implementer.
 ---
 
 # Create GitHub Issue
 
-Capture enough context for a later implementer to understand and assess the problem independently. Keep registration lightweight so recording deferred work does not expand the active task.
+Read and apply [better-docs](../better-docs/SKILL.md) when drafting the issue body. Follow repository templates without padding optional sections.
 
-## Describe the problem concisely
+## Make the work recognizable
 
-Use the conversation and evidence already available. Inspect only what is needed to make the issue accurate and understandable; registration does not require a root-cause investigation or solution design. Distinguish observations from hypotheses and material unknowns.
+Write a short task title that makes the affected behavior and requested action clear in an issue list. Distinguish a request to fix a bug from one to investigate a symptom or decide a policy. Avoid assuming a solution or outcome. For example, “Decide how to handle duplicate booking change alerts” keeps the decision open.
 
-Give the issue a concrete title describing the problem or desired outcome. Prefer a short body covering:
+Open briefly with what happens, when, and who or what it affects. State the agreed outcome or ask the open question without assuming an answer. State limits that affect the outcome. Describe exclusions as limits of this change without making future guarantees. For a simple bug, the symptom and impact may suffice without headings or a recap.
 
-- What happens, or what capability is needed, and under what conditions.
-- Who is affected and how. For a bug, the observed failure and its impact can be enough. State agreed outcomes, but do not derive acceptance criteria from an unapproved proposal, even in broader terms.
-- Essential evidence or constraints, such as a reproduction, code link, or established requirement, when useful.
+When several rules define the outcome, group them under Markdown headings that name distinct concerns, such as eligibility and delivery. Keep each condition and its expected result in the same bullet.
 
-Read and apply [better-docs](../better-docs/SKILL.md) when drafting the issue body. A short paragraph or a few bullets often suffice; omit empty sections, speculative checklists, and repetition. Follow applicable repository templates without padding optional sections.
+## Give the next person enough to act and verify
 
-## Leave solution design with the implementer
+Use existing evidence. Inspect only what accuracy requires. Add examples or links only when they help someone reproduce the problem, verify the agreed outcome, or check what must stay unchanged. Separate observations from hypotheses. Keep open points only if they affect the next decision or action.
 
-Do not make an implementation plan, choose an architecture, or prescribe code changes as part of registration. Frame success through observable behavior or concrete effects on understanding and maintaining the code, rather than a preferred implementation shape.
-
-Preserve explicit user requirements and agreed design decisions, including material reasons. Retain existing technical clues or possible approaches only when useful; distinguish confirmed facts from hypotheses and optional ideas from requirements. Do not invent approaches to fill out an issue. If the user explicitly requests implementation guidance, honor that scope and distinguish proposals from settled decisions.
-
-Check what the user agreed to. Permission to file an issue alone does not settle a proposed solution. Preserve the scope of an approved draft.
+Preserve explicit requirements, agreed designs, and their reasons. Leave implementation choices open unless guidance is requested. Permission to file does not approve a proposed solution. Label useful proposals as such and never turn them into requirements or acceptance criteria, even in broader terms. Preserve the scope of an approved draft.
 
 ## Draft or file within scope
 
