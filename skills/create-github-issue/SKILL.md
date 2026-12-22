@@ -1,31 +1,31 @@
 ---
 name: create-github-issue
-description: Draft or file concise GitHub issues when the user wants to record a bug or engineering task for later, leaving implementation design to the eventual implementer.
+description: Draft or file concise GitHub issues when the user wants to record a bug, engineering task, investigation, or open decision for later, leaving implementation design to the eventual implementer.
 ---
 
 # Create GitHub Issue
 
-Capture enough context for a later implementer to understand and assess the problem independently. Keep registration lightweight so recording deferred work does not expand the active task.
+Help someone who missed the discussion recognize the issue in a list and understand what needs attention when they open it. Keep registration lightweight so recording deferred work does not expand the active task.
 
 ## Describe the problem concisely
 
 Use the conversation and evidence already available. Inspect only what is needed to make the issue accurate and understandable; registration does not require a root-cause investigation or solution design. Distinguish observations from hypotheses and material unknowns.
 
-Give the issue a concrete title describing the problem or desired outcome. Prefer a short body covering:
+Name the affected behavior in the title and include the symptom, desired change, or question that distinguishes this issue from similar ones. For example, “Should guests keep access to shared files after a project is archived?” leaves the decision open. “Revoke guest access on archive” implies it is settled.
 
-- What happens, or what capability is needed, and under what conditions.
-- Who is affected and how. For a bug, the observed failure and its impact can be enough. State agreed outcomes, but do not derive acceptance criteria from an unapproved proposal, even in broader terms.
-- Essential evidence or constraints, such as a reproduction, code link, or established requirement, when useful.
+Open the body with what happens or is missing, when it matters, and how it affects people or systems. For a simple bug, the observation and impact can be enough. If an outcome is agreed, state it alongside the current gap. If the work is to investigate or decide, identify the question to answer.
+
+Include evidence such as a reproduction, code link, or established requirement when it helps someone assess the issue.
 
 Read and apply [better-docs](../better-docs/SKILL.md) when drafting the issue body. A short paragraph or a few bullets often suffice; omit empty sections, speculative checklists, and repetition. Follow applicable repository templates without padding optional sections.
 
 ## Leave solution design with the implementer
 
-Do not make an implementation plan, choose an architecture, or prescribe code changes as part of registration. Frame success through observable behavior or concrete effects on understanding and maintaining the code, rather than a preferred implementation shape.
+Do not make an implementation plan, choose an architecture, or prescribe code changes as part of registration. Describe agreed success criteria through observable behavior or concrete effects on understanding and maintaining the code.
 
 Preserve explicit user requirements and agreed design decisions, including material reasons. Retain existing technical clues or possible approaches only when useful; distinguish confirmed facts from hypotheses and optional ideas from requirements. Do not invent approaches to fill out an issue. If the user explicitly requests implementation guidance, honor that scope and distinguish proposals from settled decisions.
 
-Check what the user agreed to. Permission to file an issue alone does not settle a proposed solution. Preserve the scope of an approved draft.
+Permission to file an issue alone does not settle a proposed solution. Do not derive acceptance criteria from an unapproved proposal, even in broader terms. Preserve the scope of an approved draft.
 
 ## Draft or file within scope
 
