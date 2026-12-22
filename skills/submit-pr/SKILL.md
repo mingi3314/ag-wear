@@ -15,12 +15,20 @@ Use `gh` to create the pull request.
 
 Read and apply [better-docs](../better-docs/SKILL.md) when drafting the PR body. Check the title and body against the actual diff and available evidence. Label relevant inferences and omit unsupported details.
 
-Name the affected area and the change in the title. Briefly explain the problem, its impact, and how behavior changes. For a refactor, name the structural change, its purpose, and the behavior it preserves. Keep any condition, exclusion, or rollout dependency that changes that conclusion in the opening. For a small change, build on the title in a few sentences without extra headings or repetition.
+Name the affected area and the change in the title. Briefly explain the problem and its impact. Make clear in prose alone how behavior changes and who or what is affected. For a refactor, name the structural change, its purpose, and the behavior it preserves. Keep any condition, exclusion, or rollout dependency that changes that conclusion in the opening. For a small change, build on the title in a few sentences without extra headings or repetition.
 
 ## Support the review
 
 When it helps reviewers understand the change without reading the code, trace the main flow as implemented. Explain what each relevant component does and what it receives, sends, or stores. Use the evidence to explain which results callers can rely on and what happens on important failures. Mention internal algorithms or classes only when they affect a design choice or review decision.
 
-When reviewers need to assess several topics, use Markdown headings that distinguish them, such as how the fix works and how it was verified. Explain design choices, tradeoffs, or release order only where they matter. Use an example or diagram if it clarifies a complex flow.
+When reviewers need to assess several topics, use Markdown headings that distinguish them, such as how the fix works and how it was verified. Explain design choices, tradeoffs, or release order only where they matter.
 
 Distinguish what added tests assert from what execution records confirm. Report only verified results and flag material gaps. When several checks or gaps matter, give each a bullet that states its scope and status. Keep conclusions visible and collapse only long raw output worth retaining.
+
+## Visual aids
+
+When reviewers would have to piece together branches, merges, or retries across steps or actors, place a small Mermaid diagram beside the relevant explanation. Use a table or list for simple comparisons across conditions. Prose usually suffices for a small change.
+
+Focus on one question. Trace a concrete input or action to an observable outcome. Aim for 4–8 nodes and prefer a left-to-right layout when it reads easily. Keep key exceptions and limits in the prose without repeating the diagram step by step.
+
+Check each arrow, branch, and guarantee against the evidence. Omit unsupported outcomes. For example, a wait limit alone does not establish success at timeout.
