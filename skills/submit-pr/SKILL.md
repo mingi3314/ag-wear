@@ -19,6 +19,8 @@ Name the affected area and the change in the title. Briefly explain the problem,
 
 ## Support the review
 
+When it helps reviewers understand the change without reading the code, trace the main flow as implemented. Explain what each relevant component does and what it receives, sends, or stores. Use the evidence to explain which results callers can rely on and what happens on important failures. Mention internal algorithms or classes only when they affect a design choice or review decision.
+
 When reviewers need to assess several topics, use Markdown headings that distinguish them, such as how the fix works and how it was verified. Explain design choices, tradeoffs, or release order only where they matter. Use an example or diagram if it clarifies a complex flow.
 
 Distinguish what added tests assert from what execution records confirm. Report only verified results and flag material gaps. When several checks or gaps matter, give each a bullet that states its scope and status. Keep conclusions visible and collapse only long raw output worth retaining.
