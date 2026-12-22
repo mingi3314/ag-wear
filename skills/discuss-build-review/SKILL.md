@@ -17,13 +17,15 @@ Own design and implementation within the agreed scope. Use [simplify-design](../
 
 ## Implement and verify
 
-Implement the agreed behavior. Use [track-pr-follow-ups](../track-pr-follow-ups/SKILL.md) to separate discoveries with their own outcomes. Check the result yourself against the request and the failure modes that matter. Run required checks and choose further evidence in proportion to risk. A wording edit may need only a diff check. A change to batch processing may need evidence that retries preserve totals without duplicate writes.
+Implement the agreed behavior. Apply each decision within its agreed scope. If you hand off part of the work, share the relevant decisions, their rationale, and source material. Identify what remains open to judgment.
+
+Use [track-pr-follow-ups](../track-pr-follow-ups/SKILL.md) to separate discoveries with their own outcomes. Inspect the actual change against the original request and agreements. If the user chose a specific approach, verify that the relevant execution path uses it. Run required checks and choose further evidence in proportion to the risk of the relevant failure modes. A wording edit may need only a diff check. A change to batch processing may need evidence that retries preserve totals without duplicate writes.
 
 ## Review the implementation
 
 Follow explicit review instructions first. Otherwise, after your checks, request one independent review from one reviewer. You may skip it when the remaining risk and verification evidence indicate that review would add little.
 
-Ask the reviewer to use [pr-review-v2](../pr-review-v2/SKILL.md) and assess simplification opportunities across the whole PR in that review. Provide the request, agreements, relevant constraints, and precise change including new files. Identify open questions without prescribing conclusions. If independent review is unavailable, disclose the gap and its effect on readiness.
+Ask the reviewer to use [pr-review-v2](../pr-review-v2/SKILL.md) and assess simplification opportunities across the whole PR in that review. Provide the original request, applicable decisions and constraints, relevant source material, and the precise change including new files. Identify open questions without prescribing conclusions. If independent review is unavailable, disclose the gap and its effect on readiness.
 
 As the author, independently apply [evaluate-review-feedback](../evaluate-review-feedback/SKILL.md) to decide what warrants action. Make in-scope repairs and verify the affected behavior yourself. This ends the internal review round. Assess incoming PR feedback on its own merits without automatically starting another round.
 
