@@ -1,11 +1,11 @@
-# ![Agwear — Agree, build, review](docs/agwear.svg)
+Agwear provides [Codex skills](skills/) and [engineering principles](instructions/engineering.md) for planning, implementing and reviewing code changes.
 
-**Agwear is my personal collection of Codex skills and engineering principles.** I use it to agree on behavior up front, then let Codex handle implementation, testing and review.
+![Agwear example. Before coding an order CSV export, agree to export all 340 filtered orders instead of the 25 on screen. Codex implements the export and tests across pages. An independent reviewer checks for missing rows.](docs/agwear.svg)
 
-**[Install Agwear](docs/install.md)** · [Skills](skills/) · [Principles](instructions/engineering.md)
+## Install with your agent
 
 ```text
-$discuss-build-review
-Add CSV export for orders.
-Do not push or open a PR.
+Install Agwear for Codex from
+https://github.com/mingi3314/ag-wear
+and preserve my existing settings.
 ```
