@@ -35,7 +35,11 @@ Treat meaningful comprehension cost as a finding even when no current defect is 
 
 Apply [simplify-design](../simplify-design/SKILL.md) to form an independent baseline from the original request, agreed decisions, and the base revision. Compare the proposed design against it.
 
-Infer decisions from the code, PR context, and local patterns. Separate observed facts, inferred intent, and unknown constraints. Evaluate whether each material choice fits established requirements and constraints and whether its benefits justify its costs. Explore meaningfully better alternatives without treating their advantages alone as proof that the current implementation needs correction. If a simpler alternative depends on clarifying or revising a requirement, present it as a conditional proposal in `Discussion`. Respect settled choices unless new evidence changes the trade-off.
+Infer decisions from the code, PR context, and local patterns. Separate observed facts, inferred intent, and unknown constraints. Evaluate whether each material choice fits established requirements and constraints and whether its benefits justify its costs.
+
+Across the whole change, look for code or state to remove, responsibilities to consolidate, and existing behavior to reuse while preserving agreed behavior and required guarantees. For each worthwhile proposal, cite evidence showing what it eliminates, why it works, and what costs remain.
+
+Explore meaningfully better alternatives without treating their advantages alone as proof that the current implementation needs correction. If a simpler alternative depends on clarifying or revising a requirement, present it as a conditional proposal in `Discussion`. Respect settled choices unless new evidence changes the trade-off.
 
 ## Findings
 
@@ -62,4 +66,4 @@ Write in the user's language. Order findings by `Blocker`, `Important`, then `Mi
 
 After findings, include `Needs verification` only for grounded unresolved concerns. Include `Discussion` only when a design alternative or unresolved choice would materially help the author or user. Give each discussion a descriptive title and relevant location; explain enough context, concrete benefits and costs, and conditions or uncertainties for the proposal to be assessed. Order discussions by likely value, keep depth proportional to the decision, and omit empty sections.
 
-End with a brief summary of the reviewed scope and checks actually run. If there are no findings, say so directly without inventing any.
+End with a brief summary of the reviewed scope, checks actually run, and the outcome of the simplification assessment. If there are no findings, say so directly without inventing any.
