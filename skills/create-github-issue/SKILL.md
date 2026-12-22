@@ -9,7 +9,7 @@ Read and apply [better-docs](../better-docs/SKILL.md) when drafting the issue bo
 
 ## Make the work recognizable
 
-Name the affected behavior and the distinguishing symptom, desired change, or open question in the title. “Should guests keep access to shared files after a project is archived?” leaves the decision open. “When should guest access end?” assumes it must end.
+Write a short task title that makes the affected behavior and requested action clear in an issue list. Distinguish a request to fix a bug from one to investigate a symptom or decide a policy. Avoid assuming a solution or outcome. For example, “Decide how to handle duplicate booking change alerts” keeps the decision open.
 
 Open briefly with what happens, when, and who or what it affects. State the agreed outcome or ask the open question without assuming an answer. State limits that affect the outcome. Describe exclusions as limits of this change without making future guarantees. For a simple bug, the symptom and impact may suffice without headings or a recap.
 

@@ -20,7 +20,7 @@ Omit unresolved points by default. State an open point where it affects a reader
 
 ## Make the document usable
 
-- Make the behavior, decision, or next action clear on a first scan. Supply the context a new reader needs where the conclusion first appears. Keep private discussion out of the deliverable.
+- Use progressive disclosure. Lead with the behavior, decision, or next action and the scope a new reader needs to interpret it on a first scan. Put supporting details and evidence where readers can find them later. Keep private discussion out of the deliverable.
 - Use short Markdown headings to distinguish topics readers look up separately. Group items by one criterion at a time. Use one bullet per point readers check independently. Write short, complete sentences, splitting long ones within the bullet. State shared context once. Bold key terms when they help readers find the right case.
 - Keep conditions and exceptions with their rules and causes with their effects. Use an example, diagram, or table when it makes a rule, flow, or comparison easier to grasp.
 - Describe the current procedure. Keep decision history where it helps readers assess the choice.
