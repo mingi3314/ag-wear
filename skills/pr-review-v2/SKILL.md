@@ -62,7 +62,13 @@ Do not automatically rank maintainability or design findings as `Minor`. Treat i
 
 ## Synthesis and output
 
-Write in the user's language. Order findings by `Blocker`, `Important`, then `Minor`; show the type in each title. For every finding, give its location, the concrete problem and supporting evidence, its consequences, and why it warrants attention in this PR. Omit empty priority sections.
+Write in the user's language. For a focused question, answer it directly and include only relevant context. Keep simple reviews and reviews without findings brief.
+
+For a full review, open with the PR link, then summarize `WHY` (the original problem and intended outcome), `HOW` (what changes in the main execution path), and `WHAT` (the difference someone can observe afterward). Label inferred intent. For a branch or diff without a PR, identify the comparison in place of the link.
+
+Order findings by `Blocker`, `Important`, then `Minor`. Show the type in each title and omit empty priority sections. Write each finding once as a standalone GitHub comment draft an author can understand without the rest of the review. Cite the file and lines, describe when the issue arises, and explain what happens, what was expected, and why the difference matters. Include the evidence that ties the impact to this change.
+
+Use a table or timeline when it clarifies tricky time boundaries, concurrent events, or differences between implementations.
 
 After findings, include `Needs verification` only for grounded unresolved concerns. Include `Discussion` only when a design alternative or unresolved choice would materially help the author or user. Give each discussion a descriptive title and relevant location; explain enough context, concrete benefits and costs, and conditions or uncertainties for the proposal to be assessed. Order discussions by likely value, keep depth proportional to the decision, and omit empty sections.
 
