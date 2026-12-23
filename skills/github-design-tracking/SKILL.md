@@ -48,4 +48,6 @@ When moving historical material out of an existing body, preserve useful evidenc
 
 Split out a child issue when work is independently reviewable or actionable, respecting the user's chosen phase and scope. Derive implementation tasks as decisions become sufficiently clear; keep unresolved design questions visible.
 
-Each task should carry the relevant design decision or branch link, its purpose, observable completion criteria, appropriate verification, and dependencies that matter. Keep the parent issue's index useful for navigating the work. If an agreed decision is revised, identify affected tasks rather than leaving them tied to obsolete behavior.
+For work across components, keep the shared behavior in the parent issue. Show who supplies what, what consumers can rely on during failures, and how to verify the combined result. Distinguish prerequisites for starting work from those needed only for integration or release.
+
+Give each task enough context to start from its link alone. Include the relevant decision and reason, accepted limits, dependencies, and observable completion criteria. Link back to the parent for shared details. When a decision changes, identify affected tasks and revise their scope, sequencing, or verification when authorized.
