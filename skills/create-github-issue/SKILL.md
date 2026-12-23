@@ -19,11 +19,17 @@ When several rules define the outcome, group them under Markdown headings that n
 
 Preserve information readers need to understand, evaluate, and resolve the issue. Remove repetition and details that do not contribute to those goals.
 
-Use existing evidence. Inspect only what accuracy requires. Add examples or links only when they help someone reproduce the problem, verify the agreed outcome, or check what must stay unchanged. Keep open points only if they affect the next decision or action.
+Use existing evidence. Inspect only what accuracy requires. Include the facts needed to start in the issue itself. Link to deeper context with a short indication of what to check there, especially when a previous PR illustrates an edge case but its design is optional.
 
 For an investigated problem, explain where and why it occurs to the extent known. Describe the existing behavior, data contracts, or constraints that explain the failure or establish the intended behavior, even when leaving implementation choices open. Distinguish confirmed facts from hypotheses and implementation proposals.
 
 Preserve explicit requirements, agreed designs, and their reasons. Leave implementation choices open unless guidance is requested. Permission to file does not approve a proposed solution. Label useful proposals as such and never turn them into requirements or acceptance criteria, even in broader terms. Preserve the scope of an approved draft.
+
+When a constraint affects the design, pair the required guarantee with any explicitly accepted tolerance or fallback. For example, “If the daily import fails, keep showing the last complete report with its original timestamp. The next scheduled run can refresh it.” Never infer a tolerance from silence.
+
+Make ambiguous outcomes testable with a representative input and an observable result. For example, “After a $20 partial refund on a $50 sale, the original sale date shows $30 and one sale.” Specify a test method only when it matters to the evidence required.
+
+Keep open points only when they affect the next action. Say what needs a decision before work can proceed and what can proceed independently.
 
 ## Draft or file within scope
 
