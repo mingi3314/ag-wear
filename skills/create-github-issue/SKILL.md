@@ -1,6 +1,6 @@
 ---
 name: create-github-issue
-description: Draft or file concise GitHub issues when the user wants to record a bug, engineering task, investigation, or open decision for later, leaving implementation design to the eventual implementer.
+description: Draft or file GitHub issues when the user wants to record a bug, engineering task, investigation, or open decision for later, leaving implementation design to the eventual implementer.
 ---
 
 # Create GitHub Issue
@@ -17,7 +17,7 @@ When several rules define the outcome, group them under Markdown headings that n
 
 ## Give the next person enough to act and verify
 
-Judge brevity by the effort it takes to understand the issue and act on it. Keep explanations that save the next person from repeating the investigation. Cut repetition, incidental details, and investigation history that does not affect a decision.
+Preserve information readers need to understand, evaluate, and resolve the issue. Remove repetition and details that do not contribute to those goals.
 
 Use existing evidence. Inspect only what accuracy requires. Add examples or links only when they help someone reproduce the problem, verify the agreed outcome, or check what must stay unchanged. Keep open points only if they affect the next decision or action.
 
