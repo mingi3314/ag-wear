@@ -33,7 +33,7 @@ Treat meaningful comprehension cost as a finding even when no current defect is 
 
 ### Decision perspective
 
-Apply [simplify-design](../simplify-design/SKILL.md) to form an independent baseline from the original request, agreed decisions, and the base revision. Compare the proposed design against it.
+Form an independent baseline from the original request, agreed decisions, and the base revision. Compare the proposed design against it.
 
 Infer decisions from the code, PR context, and local patterns. Separate observed facts, inferred intent, and unknown constraints. Evaluate whether each material choice fits established requirements and constraints and whether its benefits justify its costs.
 
@@ -43,7 +43,7 @@ Explore meaningfully better alternatives without treating their advantages alone
 
 ## Findings
 
-Before reporting, apply [evaluate-review-feedback](../evaluate-review-feedback/SKILL.md) yourself to each candidate. Check the facts against the change, trace who encounters the problem and assess its impact. Keep a finding when it helps the author act or decide, even for a small impact or a real comprehension barrier. Drop speculation and personal preferences. A costly proposed fix can be discarded while retaining the underlying risk.
+Before reporting each candidate, check the facts against the change, trace who encounters the problem and assess its impact. Keep a finding when it helps the author act or decide, even for a small impact or a real comprehension barrier. Drop speculation and personal preferences. A costly proposed fix can be discarded while retaining the underlying risk.
 
 Classify each finding by its nature:
 
