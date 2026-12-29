@@ -17,6 +17,8 @@ Ask your agent to install Agwear.
 
 > Install Agwear for Codex from <https://github.com/mingi3314/ag-wear> and preserve existing settings.
 
+The shared instructions use the `ego-browser` skill by default for browser tasks. Install it separately if you plan to use that default.
+
 Then try a change in your project.
 
 ```text

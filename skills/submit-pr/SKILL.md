@@ -1,11 +1,11 @@
 ---
 name: submit-pr
-description: Create a GitHub pull request with a Korean title and a description that makes the purpose and approach easy to review.
+description: Create a GitHub pull request or revise its description with a Korean title and a description that makes the purpose and approach easy to review.
 ---
 
 # Submit PR
 
-Use `gh` to create the pull request.
+Use `gh` to create or update the pull request.
 
 - Follow the repository's existing commit-title convention. If no clear convention exists, refer to previous merged PRs.
 - Write the PR title and body in Korean.
@@ -15,7 +15,7 @@ Use `gh` to create the pull request.
 
 Read and apply [better-docs](../better-docs/SKILL.md) when drafting the PR body. Check the title and body against the actual diff and available evidence. Label relevant inferences and omit unsupported details.
 
-Name the affected area and the change in the title. Read the title and first sentence together. Can a reviewer tell what problem the change addresses and why it matters? If the next sentence explains why an opening example matters, lead with that explanation. Keep the example only if it adds insight. Make clear in prose alone how behavior changes and who or what is affected. For a refactor, name the structural change, its purpose, and the behavior it preserves. Keep conditions, exclusions, and rollout dependencies that change the conclusion up front. Put deployment steps with the implementation details. For a small change, build on the title in a few sentences without extra headings or repetition.
+Name the affected area and the change in the title. If the next sentence explains why an opening example matters, lead with that explanation. Keep the example only if it adds insight. Make clear in prose alone how behavior changes and who or what is affected. For a refactor, name the structural change, its purpose, and the behavior it preserves. Keep conditions, exclusions, and rollout dependencies that change the conclusion up front. Put deployment steps with the implementation details. For a small change, build on the title in a few sentences without extra headings or repetition.
 
 ## Support the review
 
@@ -32,3 +32,11 @@ When reviewers would have to piece together branches, merges, or retries across 
 Focus each diagram on one question. Trace a concrete input or action to an observable outcome. Aim for 4–8 nodes and prefer a left-to-right layout when it reads easily. Keep key exceptions and limits in the prose without repeating the diagram step by step.
 
 Check each arrow, branch, and guarantee against the evidence. Omit unsupported outcomes. For example, a wait limit alone does not establish success at timeout.
+
+## Review the finished draft before publishing
+
+After drafting, read only the title and body as a teammate who missed the discussion. In your own words, explain who encounters what problem, what changes for them, and what remains unverified. Check whether the title and opening alone convey why the change matters.
+
+Where your explanation relies on the conversation, a linked issue, or the diff, revise the draft and read it again. Replace internal labels and experiment names with the behavior they describe. When a choice matters, explain the alternatives and evidence briefly where the choice comes up. Treat expected benefits as goals until measured.
+
+For a complex change, if independent review is authorized and useful, ask a reader with only the title and body to summarize the change and flag missing context. Resolve gaps before posting. Check revised claims against the diff and verification results.
