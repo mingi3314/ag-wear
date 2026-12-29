@@ -1,6 +1,0 @@
-interface:
-  display_name: "Refactor"
-  short_description: "Behavior-preserving readable cleanup"
-  default_prompt: "Use $refactor to clean up this code area while preserving behavior and clarifying responsibility boundaries."
-policy:
-  allow_implicit_invocation: false

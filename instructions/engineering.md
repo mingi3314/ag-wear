@@ -31,3 +31,7 @@ Explain the problem, resulting behavior, and reasoning. State the evidence and a
 Write repository prose that stands on its own. Describe behavior first, then explain relevant guarantees and exceptions. Use comments to explain policies and implementation choices whose reasons are hard to infer. Keep review-only comparisons in the PR discussion.
 
 Apply the `write-docstrings` skill when writing or revising docstrings.
+
+# Browser use
+
+For browser interaction, follow the `ego-browser` skill by default unless the user names a different browser or the task requires a tool `ego-browser` cannot provide.
