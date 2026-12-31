@@ -1,0 +1,7 @@
+interface:
+  display_name: "Self Review"
+  short_description: "Revisit your work before requesting review"
+  default_prompt: "Use $self-review to revisit your work."
+
+policy:
+  allow_implicit_invocation: false
