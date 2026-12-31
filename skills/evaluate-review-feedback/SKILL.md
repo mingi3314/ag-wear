@@ -16,13 +16,6 @@ For example, if a caller can silently lose a failed write, report the loss even 
 - **Impact.** Consider likelihood under failure conditions, severity, blast radius, detectability, and recovery. Keep rare catastrophic or silent failures visible. State assumptions where evidence runs out.
 - **Remedy.** Compare leaving the behavior alone, clarifying the contract, a smaller repair, or an upstream fix. Weigh the benefit against regression risk and maintenance costs such as new states, cancellation paths, compatibility obligations, and tests.
 
-Explain the decisive evidence and remaining uncertainty. Keep validity, priority, and recommended action separate. Authors may use these outcomes when useful.
-
-- `ACCEPT`: implement substantially as requested.
-- `ACCEPT_SIMPLIFIED`: address the issue with a smaller change.
-- `CONTRACT_ONLY`: clarify the contract or seek agreement to revise it.
-- `DEFER_NEEDS_EVIDENCE`: require stronger reachability or operational evidence.
-- `UPSTREAM`: avoid local complexity until the dependency provides the needed primitive.
-- `REJECT`: the claim or its prerequisites do not hold.
+Explain the decisive evidence and remaining uncertainty. Keep validity, priority, and recommended action separate.
 
 For a standalone assessment, default to analysis only. Within an authorized implementation, apply these criteria to guide repairs. Posting or resolving GitHub comments and submitting reviews each require authorization.

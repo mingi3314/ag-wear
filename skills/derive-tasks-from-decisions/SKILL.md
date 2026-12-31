@@ -5,10 +5,11 @@ description: Identify and track work that remains after a product requirement, p
 
 # Derive Tasks From Decisions
 
-1. **Find the accepted behavior.** Read the decision and its authoritative spec or merged diff. When an issue or PR is closed, verify the outcome and look for explicit agreement if the proposed change did not land. Report unresolved choices before treating them as implementation work.
-2. **Compare with current behavior.** Trace the affected entry points and the relevant data, tests, or operating procedure. Identify what already meets the decision and what is missing. If the existing flow could meet the goal with a small change to the requirement, explain the concrete tradeoff and confirm the change before treating it as agreed.
-3. **Scope the work to the requested owners.** Treat backend, frontend, design, operations, and QA as possible owners. Follow the scope in the request and surface work outside it when it affects sequencing. Group changes that share an observable outcome. Split work when it can be verified or delivered independently.
-4. **Carry the decision into each task.** State the gap, the reason for the relevant constraint, and any agreed tolerance that changes the scope. For work split across components, identify what each side supplies or relies on and how to verify the handoff. Keep the end-to-end check with the work that can actually exercise it.
-5. **Track verified gaps.** Check for existing tasks that cover the same outcome. When filing is requested or part of an agreed workflow, use [create-github-issue](../create-github-issue/SKILL.md). Link the accepted decision, include observable completion criteria, and use the established parent or project when one exists. Verify the issue and its links after filing.
+Identify the gap between an accepted decision and current behavior.
 
-Summarize the accepted behavior, what already covers it, and the actionable gaps with their dependencies or issue links. For requests limited to assessment, give the findings and suggested task boundaries. Start implementation only when requested.
+- **Confirm the decision.** Check the authoritative spec or merged change. For closed issues or PRs, verify what actually landed or was explicitly agreed. Flag open choices.
+- **Trace current behavior.** Check affected entry points, data, tests or operations. Explain what already works. If a requirement change would simplify the work, explain the tradeoff and get agreement before relying on it.
+- **Scope the remaining work.** Respect the requested owners. Group related changes by outcome and split independently deliverable work. Surface dependencies outside that scope and distinguish what must happen before implementation, integration or release.
+- **Define completion.** Give each task its gap, rationale, accepted tolerances and observable acceptance criteria. For shared behavior, specify what each side provides and how to test the handoff. Assign end-to-end verification to the work that can exercise it.
+
+Reuse existing tasks. When filing is requested or part of an agreed workflow, use [create-github-issue](../create-github-issue/SKILL.md), link the decision and established parent or project, then verify the issue and its links. For assessment requests, stop after reporting existing coverage, gaps and proposed tasks. Start implementation only when requested.

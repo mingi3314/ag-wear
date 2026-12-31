@@ -5,49 +5,28 @@ description: "Organize ongoing engineering design in GitHub issues with a naviga
 
 # GitHub Design Tracking
 
-Make the current design understandable from the issue body alone, with links to comments that explain the evidence, alternatives, and reasons behind it.
+## Maintain the design in the issue
 
-## Establish scope and authority
+The issue body is the reference for the current design and open questions. Make it understandable on its own. Follow the user's structure and project conventions.
 
-Use the user's chosen repository, issue, and documentation conventions. Read the latest body and relevant comments before updating existing work. If an issue needs to be created, check for an existing one covering the same design first.
+- Organize the design around the main questions. Keep references stable as you expand a topic. Show each decision, its constraints and a brief reason. Link to the relevant discussion and authoritative policies.
+- Keep proposals and unresolved choices distinct from accepted decisions. In conversation, focus on the question at hand, the assumptions it depends on and the tradeoffs that matter. Revisit earlier decisions when new evidence changes them.
+- If an approved document becomes the source of truth, link to it and use the issue as a summary and task index.
 
-Scope the single source of truth (SSOT) explicitly: the body describes the current engineering design and its open questions. Link to authoritative product policies and external contracts without duplicating their ownership. If an agreed final design document later becomes canonical, make that handoff explicit and keep the issue as its summary and task index.
+## Preserve decision history
 
-Comments hold the decision history in this workflow. Add separate decision records or workspace documents when requested or required by project conventions.
+Use comments for significant evidence, alternatives, conclusions and remaining questions. Tie each comment to its topic. When a decision changes, explain why in a new comment and update the body to show the current decision.
 
-Applying this skill does not authorize GitHub writes. Create or update issues, comments, or tasks when requested or already authorized. Continue under existing authorization without asking again for each routine update.
+Create or update issues, comments and tasks only when requested or already authorized. Check for an existing issue before creating one.
 
-## Keep a navigable design map
+1. Read the latest body and relevant comments.
+2. Record substantive decisions in comments. Preserve useful history in a comment before removing it from the body.
+3. Refresh the body, incorporate intervening edits and link to the saved comments.
 
-Start with a few major design questions and expand only the branches that need detail. Preserve the user's structure and keep identifiers stable enough to reference in comments, decisions, and tasks. Do not impose a particular domain breakdown or create an issue for every leaf.
+If a write has an uncertain outcome, read back before retrying. Stop and report uncertainty if you cannot confirm the result.
 
-In discussion, briefly identify the current branch, the parent assumptions, and the question being decided. Explain why the decision matters, the behavior it must guarantee, and the costs of realistic implementation alternatives. Identify dependencies across branches; evidence found below may require reconsidering a parent decision.
+## Connect decisions to tasks
 
-Keep the full map in the body. In conversation, show the relevant path and refresh the full map at useful milestones rather than repeating it every turn.
+In the parent issue, state what each component guarantees on success and failure and how to verify the combined result. Split out independently actionable work within the requested scope. Make each task understandable on its own. Include the decision and rationale, accepted limits, dependencies, observable completion criteria and a link to the parent.
 
-## Separate current design from history
-
-| Issue body: current state | Comments: review history |
-| --- | --- |
-| Goals, scope, and important constraints | The question and context of a particular investigation |
-| Design map and topic status | Code observations, evidence, and alternatives |
-| Accepted decisions and concise rationale | Proposals, review outcomes, and reasons for decisions or changes |
-| Open questions and links to relevant discussions | Follow-up questions and next investigation steps |
-
-Distinguish policy requirements, observed facts, assumptions, proposals, and accepted decisions. Track topic status using terms that fit the project, such as under review, decided, or deferred. An unresolved topic remains visible in the body without presenting a proposal as a settled choice.
-
-A transient statement such as “we are discussing A2 next” belongs in a comment or conversation. The body can show that A2 is under review, what remains unresolved, and where to find its discussion.
-
-Record a comment when an investigation, comparison, review, or decision produces a meaningful outcome. GitHub already supplies timestamps; add a separate date when the evidence has a distinct effective date. A useful comment identifies its map location, material premises and evidence, conclusion or proposal, and remaining questions. Scale detail to the outcome; avoid transcript dumps and empty template fields.
-
-When an accepted decision changes, preserve the earlier reasoning and explain the change in a new comment. Update the affected body text to the currently valid design, including any affected constraints or questions, and link to the supporting comment. Avoid accumulating amendment prose or competing conclusions in the body.
-
-When moving historical material out of an existing body, preserve useful evidence in a comment before removing it. For substantive updates, record the history first and then refresh the body so its references resolve. Incorporate intervening edits rather than overwriting another contributor's work from an old snapshot. If a write has an uncertain outcome, read back before retrying; stop and report uncertainty if success cannot be established.
-
-## Connect decisions to implementation
-
-Split out a child issue when work is independently reviewable or actionable, respecting the user's chosen phase and scope. Derive implementation tasks as decisions become sufficiently clear; keep unresolved design questions visible.
-
-For work across components, keep the shared behavior in the parent issue. Show who supplies what, what consumers can rely on during failures, and how to verify the combined result. Distinguish prerequisites for starting work from those needed only for integration or release.
-
-Give each task enough context to start from its link alone. Include the relevant decision and reason, accepted limits, dependencies, and observable completion criteria. Link back to the parent for shared details. When a decision changes, identify affected tasks and revise their scope, sequencing, or verification when authorized.
+Distinguish prerequisites for starting, integrating and releasing. When decisions change, identify affected tasks and update their scope, order or checks when authorized.
