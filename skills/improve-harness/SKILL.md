@@ -16,10 +16,16 @@ Start with an observed failure or a rule whose value is uncertain. Trace what th
 - Revisit temporary workarounds as models and workflows change. Would a more capable model still need this instruction? When the benefit is unclear and removal is low-risk and reversible, try simplifying or removing the rule. Watch for the original failure in subsequent work and restore guidance if needed.
 - Preserve user preferences, project constraints, and approval requirements unless explicitly changed.
 
+## Design the evaluation
+
+Define what should improve, how to observe it, and what must stay intact. For wording edits, check clarity and intent. For behavioral changes, compare alternatives on the same tasks. For structural changes, repeat trials as needed and include tasks held out from design and tuning.
+
+Choose tasks that require the capability under test. Preserve the conditions that make the work difficult. Preserve access to the original evidence without giving away what agents must discover. Include cases that could overturn your preferred conclusion.
+
 ## Verify the effect
 
-Define the expected improvement, observable success criteria, and behavior to preserve before testing. Check wording edits for clarity and unchanged intent. For behavioral changes, compare relevant alternatives on the same tasks. For structural changes, repeat trials as needed and include tasks held out from design and tuning.
+Use independent sessions for generation comparisons. Match inputs, available evidence, and model settings. Keep expected answers and other trials’ outputs out of generation sessions. Where feasible, hide version labels until scoring is complete.
 
-Use independent sessions for generation comparisons. Match inputs, available evidence, and model settings. Withhold expected answers and previous outputs. Where feasible, hide version labels until scoring is complete. Compare outcomes, regressions, time, and cost.
+Check installation, discovery, and actual use separately. Confirm the agent received the instructions and faced the relevant decision. Inspect the outputs yourself against the original examples and criteria. Compare outcomes, regressions, time, and cost.
 
-Check installation, discovery, and actual use separately. Confirm the agent received the instructions and faced the relevant decision. Inspect the outputs yourself against the original examples and criteria. Record the decision, supporting evidence, and what remains untested. Stop when further trials are unlikely to change the decision.
+If results look similar, check whether the evaluation could detect a meaningful difference before claiming equivalence. Limit conclusions to the conditions tested. Record the decision, evidence, and remaining uncertainty. Stop when further trials are unlikely to change the decision.
