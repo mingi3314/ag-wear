@@ -64,9 +64,7 @@ Do not automatically rank maintainability or design findings as `Minor`. Treat i
 
 Write in the user's language. Answer focused questions directly. Keep simple reviews brief and say when you found no issues.
 
-For an internal handoff to the implementer, summarize each finding with its priority, type and location. Cite evidence from the base and the change to show the trigger and impact. Separate open questions from confirmed findings.
-
-For a full review outside that handoff, use the GitHub format below.
+For a full review, use the GitHub format below unless another format is requested.
 
 - Open with the PR link or identify the revisions compared. Summarize `WHY` (problem and goal), `HOW` (main execution path) and `WHAT` (observable change). Label inferred intent.
 - Order findings by `Blocker`, `Important`, then `Minor`. Give each a type in its title and write it once as a standalone GitHub comment draft. Cite file and lines, trigger, expected and actual behavior, impact and evidence tying it to the change. Use a table or timeline when it clarifies the issue.
